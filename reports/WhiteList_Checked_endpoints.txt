@@ -1,60 +1,68 @@
-OK 166ms saas.sin.fan:443
-OK 166ms bg5.univesalsrv.com:443
-OK 2ms 188.114.98.0:443
-OK 163ms bg2.univesalsrv.com:443
-OK 2ms 104.17.147.22:443
-OK 2ms 172.64.150.43:443
-OK 3ms 162.159.135.234:443
-OK 189ms md3.univesalsrv.com:443
-OK 171ms qq.utiltools.site:443
-OK 122ms 45.12.63.96:443
-OK 150ms www.speedtest.net:443
-OK 123ms 150.40.126.21:443
-OK 2ms 188.114.97.6:443
-OK 162ms rs1.univesalsrv.com:443
-OK 170ms rs4.univesalsrv.com:443
-OK 126ms rs5.univesalsrv.com:443
-OK 3ms 172.64.153.61:443
-OK 141ms 89.35.14.32:443
-OK 126ms rs3.univesalsrv.com:443
-OK 139ms edge.bookmai.com:443
-OK 2ms 162.159.130.234:443
-OK 148ms studio.10media.top:443
-OK 2ms 188.114.99.0:8880
-OK 116ms 150.40.126.22:443
-OK 117ms 150.40.126.24:443
-OK 533ms reaza.localip.ir:443
-OK 406ms 36a466g.fi1.h1clayd.click:443
-OK 161ms bg4.univesalsrv.com:443
-OK 136ms bg3.univesalsrv.com:443
-OK 219ms cl-glb6e059ee.gcdn.co:443
-OK 245ms samgeez.online:8443
-OK 162ms rs2.univesalsrv.com:443
-OK 2ms 151.101.173.81:443
-OK 2ms 188.114.98.0:2053
-OK 232ms 13.140.56.100:14430
-OK 129ms nl2.balancer.vbuste-bot.com:443
-OK 38ms www.epicgames.com:2095
-OK 49ms us2-2.998998.best:443
-OK 237ms 95.174.68.188:14430
-OK 292ms de2.balancer.vbuste-bot.com:443
-OK 447ms cmfree-hkt.leyali.kdns.fr:443
-OK 96ms 185.125.50.181:443
-OK 127ms 89.35.14.34:443
-OK 82ms 140.225.199.234:443
-OK 140ms 72.56.241.230:443
-OK 126ms fl1.balancer.vbuste-bot.com:443
-OK 2ms 172.64.229.129:2052
-OK 392ms de1.balancer.vbuste-bot.com:443
-OK 134ms 89.35.14.31:443
-OK 279ms md2.univesalsrv.com:443
-OK 92ms 64.188.70.56:443
-OK 92ms 130.49.161.70:443
-OK 102ms 189.74.115.9:443
-OK 82ms 189.74.117.24:443
-OK 104ms 189.74.116.8:443
-OK 88ms 185.178.208.140:443
-OK 481ms pyskyzoc.edgecdn.pro:443 cached
-OK 47ms nl.fatvenv.space:443
-OK 20ms usa.fatvenv.space:443
-OK 29ms dem.fatvenv.space:443
+OK 166ms saas.sin.fan:443 cached
+OK 166ms bg5.univesalsrv.com:443 cached
+OK 2ms 188.114.98.0:443 cached
+OK 163ms bg2.univesalsrv.com:443 cached
+OK 2ms 104.17.147.22:443 cached
+OK 2ms 172.64.150.43:443 cached
+OK 3ms 162.159.135.234:443 cached
+OK 189ms md3.univesalsrv.com:443 cached
+OK 171ms qq.utiltools.site:443 cached
+OK 122ms 45.12.63.96:443 cached
+OK 150ms www.speedtest.net:443 cached
+OK 123ms 150.40.126.21:443 cached
+OK 2ms 188.114.97.6:443 cached
+OK 162ms rs1.univesalsrv.com:443 cached
+OK 170ms rs4.univesalsrv.com:443 cached
+OK 126ms rs5.univesalsrv.com:443 cached
+OK 3ms 172.64.153.61:443 cached
+OK 141ms 89.35.14.32:443 cached
+OK 126ms rs3.univesalsrv.com:443 cached
+OK 139ms edge.bookmai.com:443 cached
+OK 2ms 162.159.130.234:443 cached
+OK 148ms studio.10media.top:443 cached
+OK 2ms 188.114.99.0:8880 cached
+OK 116ms 150.40.126.22:443 cached
+OK 117ms 150.40.126.24:443 cached
+OK 533ms reaza.localip.ir:443 cached
+OK 406ms 36a466g.fi1.h1clayd.click:443 cached
+OK 161ms bg4.univesalsrv.com:443 cached
+OK 136ms bg3.univesalsrv.com:443 cached
+OK 219ms cl-glb6e059ee.gcdn.co:443 cached
+OK 245ms samgeez.online:8443 cached
+OK 162ms rs2.univesalsrv.com:443 cached
+OK 2ms 151.101.173.81:443 cached
+OK 2ms 188.114.98.0:2053 cached
+OK 232ms 13.140.56.100:14430 cached
+OK 129ms nl2.balancer.vbuste-bot.com:443 cached
+OK 38ms www.epicgames.com:2095 cached
+OK 49ms us2-2.998998.best:443 cached
+OK 237ms 95.174.68.188:14430 cached
+OK 292ms de2.balancer.vbuste-bot.com:443 cached
+OK 447ms cmfree-hkt.leyali.kdns.fr:443 cached
+OK 96ms 185.125.50.181:443 cached
+OK 127ms 89.35.14.34:443 cached
+OK 82ms 140.225.199.234:443 cached
+OK 140ms 72.56.241.230:443 cached
+OK 126ms fl1.balancer.vbuste-bot.com:443 cached
+OK 2ms 172.64.229.129:2052 cached
+OK 392ms de1.balancer.vbuste-bot.com:443 cached
+OK 134ms 89.35.14.31:443 cached
+OK 279ms md2.univesalsrv.com:443 cached
+OK 92ms 64.188.70.56:443 cached
+OK 92ms 130.49.161.70:443 cached
+OK 159ms 185.86.145.183:443 cached
+OK 164ms 37.18.14.156:1505
+OK 806ms r1.pythonmakemigreat.wiki:8443 cached
+OK 238ms 213.183.53.49:8465
+OK 180ms 194.156.117.6:443
+OK 162ms 178.72.141.108:9443
+OK 127ms 160.5.217.204:80 cached
+OK 170ms 66.90.91.123:443
+OK 167ms 45.10.54.220:443
+OK 168ms 37.228.91.218:443
+OK 172ms 185.229.9.95:443
+OK 47ms nl.fatvenv.space:443 cached
+OK 20ms usa.fatvenv.space:443 cached
+OK 29ms dem.fatvenv.space:443 cached
+OK 169ms 95.215.108.91:2083
+OK 191ms 159.194.229.179:443
