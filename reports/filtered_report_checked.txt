@@ -9,8 +9,8 @@ DROP unsupported/blocked :: #profile-web-page-url: https://t.me/GhostVpn_net
 DROP unsupported/blocked :: #announce: base64:8J+RuyBHaG9zdFZQTiAtINCR0YvRgdGC0YDRi9C5INC4INCd0LDQtNGR0LbQvdGL0Lkg0JLQn9CdCuKciO+4jyDQotC10LvQtdCz0YDQsNC8OiBAR2hvc3RWcG5fbmV0
 DROP unsupported/blocked :: # profile-title: 🥭 КIЗЯК VPN 6 BL
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # announce: base64:8J+lrSDQl9CwINGB0LLQvtCx0L7QtNGDINCyINC40L3RgtC10YDQvdC10YLQtSDimqHvuI8K8J+lrSDQktGA0LXQvNGPINC+0LHQvdC+0LLQu9C10L3QuNGPINGB0LXRgNCy0LXRgNC+0LI6IDIwMjYtMTEtMjkgLyAyMToxMiDwn6WtCuKch
-DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 21:12 (Moscow)
+DROP unsupported/blocked :: # announce: base64:8J+lrSDQl9CwINGB0LLQvtCx0L7QtNGDINCyINC40L3RgtC10YDQvdC10YLQtSDimqHvuI8K8J+lrSDQktGA0LXQvNGPINC+0LHQvdC+0LLQu9C10L3QuNGPINGB0LXRgNCy0LXRgNC+0LI6IDIwMjYtMTEtMzAgLyAwNjoxNiDwn6WtCuKch
+DROP unsupported/blocked :: # Date/Time: 2026-11-30 / 06:16 (Moscow)
 DROP unsupported/blocked :: # Количество: 0
 DROP unsupported/blocked :: #profile-update-interval: 1
 DROP unsupported/blocked :: #profile-title: 👻GhostVPN
@@ -132,10 +132,9 @@ DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
 DROP unsupported/blocked :: # profile-title: 🏴 ЧЕРНЫЕ СПИСКИ 🏴 BLACK LISTS | Полная • Full | VLESS
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 21:15 (Moscow)
-DROP unsupported/blocked :: # Количество: 338
+DROP unsupported/blocked :: # Date/Time: 2026-11-30 / 08:12 (Moscow)
+DROP unsupported/blocked :: # Количество: 1561
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-DROP duplicate :: vless://7318caa1-93d1-4a9d-c481-504599902700@155.248.175.201:23169?flow=xtls-rprx-vision-udp443&security=tls&sni=djj.zjlo.top&fp=chrome##🇯🇵
 DROP unsupported/blocked :: #announce: Обновлено: 2026-10-18 14:05:51
 DROP unsupported/blocked :: #profile-web-page-url: https://github.com/terik21/HiddifySubs-VlessKeys
 DROP unsupported/blocked :: #profile-title: WhiteKeys
@@ -143,14 +142,39 @@ DROP unsupported/blocked :: #support-url: https://t.me/freekesha21
 DROP unsupported/blocked :: #profile-update-interval: 1
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 22:27 (Moscow)
-DROP unsupported/blocked :: # Количество: 0
+DROP unsupported/blocked :: # Date/Time: 2026-11-30 / 09:10 (Moscow)
+DROP unsupported/blocked :: # Количество: 25
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 22:27 (Moscow)
-DROP unsupported/blocked :: # Количество: 110
+DROP unsupported/blocked :: # Date/Time: 2026-11-30 / 09:10 (Moscow)
+DROP unsupported/blocked :: # Количество: 116
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
+DROP duplicate :: vless://7dd69047-047e-422e-a2ba-ed773c34fd1a@37.18.15.127:444?encryption=none&type=grpc&security=reality&sni=passport.yandex.ru&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=firefox&serviceName=grpc##🇧🇬
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@213.219.213.211:443?path=%2Fmatch%2F09b29cd7%2F&security=tls&sni=play.vividesk.org&type=ws&fp=firefox##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@213.219.213.211:443?path=%2Fmatch%2F09b29cd7%2F&security=tls&sni=play.vividesk.org&type=ws&fp=ios##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@213.219.213.211:443?path=%2Fmatch%2F09b29cd7%2F&security=tls&sni=play.vividesk.org&type=ws&fp=safari##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@play.vividesk.org:443?encryption=none&path=%2Fmatch%2F09b29cd7%2F&security=tls&sni=play.vividesk.org&type=ws&fp=edge##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@play.vividesk.org:443?encryption=none&path=%2Fmatch%2F09b29cd7%2F&security=tls&sni=play.vividesk.org&type=ws&fp=ios##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@play.vividesk.org:443?encryption=none&path=%2Fmatch%2F09b29cd7%2F&security=tls&sni=play.vividesk.org&type=ws&fp=random##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@play.vividesk.org:443?encryption=none&path=%2Fmatch%2F09b29cd7%2F&security=tls&sni=play.vividesk.org&type=ws&fp=safari##🇳🇱
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&type=raw##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?flow=xtls-rprx-vision&headerType=none&host=46.243.235.172&path=%2F&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&type=tcp&fp=safari##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.205:8443?encryption=none&flow=xtls-rprx-vision&pbk=o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw&security=reality&sid=4c2f8435d7555b76&sni=support.helpscenter.xyz&type=tcp&fp=ios##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.205:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=support.helpscenter.xyz&pbk=o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw&sid=4c2f8435d7555b76&fp=qq##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?&security=reality&flow=xtls-rprx-vision&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&sid=4a8bb8586111eb8d&fp=chrome&sni=46.243.235.172&type=tcp&headerType=none&path=%2F##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?flow=xtls-rprx-vision&headerType=none&host=46.243.235.172&path=%2F&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&type=tcp&fp=edge##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?flow=xtls-rprx-vision&headerType=none&host=46.243.235.172&path=%2F&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&type=tcp&fp=ios##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?flow=xtls-rprx-vision&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&fp=edge##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?flow=xtls-rprx-vision&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&fp=ios##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?flow=xtls-rprx-vision&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&fp=random##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?flow=xtls-rprx-vision&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&fp=safari##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?security=reality&flow=xtls-rprx-vision&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&sid=4a8bb8586111eb8d&fp=firefox&sni=46.243.235.172&type=tcp&headerType=none&host=46.243.235.172&path=/##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?type=tcp&security=reality&fp=firefox&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&sid=4a8bb8586111eb8d&flow=xtls-rprx-vision##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.205:8443?encryption=none&flow=xtls-rprx-vision&pbk=o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw&security=reality&sid=4c2f8435d7555b76&sni=support.helpscenter.xyz&type=tcp&fp=firefox##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.205:8443?encryption=none&flow=xtls-rprx-vision&pbk=o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw&security=reality&sid=4c2f8435d7555b76&sni=support.helpscenter.xyz&type=tcp&fp=random##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.205:8443?encryption=none&flow=xtls-rprx-vision&pbk=o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw&security=reality&sid=4c2f8435d7555b76&sni=support.helpscenter.xyz&type=tcp&fp=safari##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.205:8443?flow=xtls-rprx-vision&pbk=o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw&security=reality&sid=4c2f8435d7555b76&sni=support.helpscenter.xyz&type=tcp&fp=edge##🌐
 DROP unsupported/blocked :: #profile-update-interval: 1
 DROP unsupported/blocked :: #profile-title: 👻GhostVPN
 DROP unsupported/blocked :: #support-url: https://t.me/GhostVpn_Support_Bot
@@ -158,119 +182,125 @@ DROP unsupported/blocked :: #profile-web-page-url: https://t.me/GhostVpn_net
 DROP unsupported/blocked :: #announce: base64:8J+RuyBHaG9zdFZQTiAtINCR0YvRgdGC0YDRi9C5INC4INCd0LDQtNGR0LbQvdGL0Lkg0JLQn9CdCuKciO+4jyDQotC10LvQtdCz0YDQsNC8OiBAR2hvc3RWcG5fbmV0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Полная • Full
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 22:27 (Moscow)
-DROP unsupported/blocked :: # Количество: 110
+DROP unsupported/blocked :: # Date/Time: 2026-11-30 / 09:10 (Moscow)
+DROP unsupported/blocked :: # Количество: 126
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=android##.𖥔
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=chrome##.𖥔
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=edge##.𖥔
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=firefox##.𖥔
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=qq##.𖥔
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@95.129.236.239:443?encryption=none&host=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&security=tls&sni=files-qzgs.login.opendns.stream&type=ws&fp=chrome##.𖥔
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@95.129.236.239:443?encryption=none&host=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&security=tls&sni=files-qzgs.login.opendns.stream&type=ws&fp=ios##.𖥔
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@95.129.236.239:443?encryption=none&host=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&security=tls&sni=files-qzgs.login.opendns.stream&type=ws&fp=qq##.𖥔
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@95.129.236.239:443?encryption=none&host=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&security=tls&sni=files-qzgs.login.opendns.stream&type=ws&fp=safari##.𖥔
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&path=%2Forigin%2F246825491%2Ffetch&packetEncoding=xudp&sni=files-qzgs.login.opendns.stream&encryption=none&fp=chrome##.𖥔
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&path=%2Forigin%2F246825491%2Ffetch&packetEncoding=xudp&sni=files-qzgs.login.opendns.stream&encryption=none&fp=firefox##.𖥔
 DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&path=%2Forigin%2F246825491%2Ffetch&packetEncoding=xudp&sni=files-qzgs.login.opendns.stream&encryption=none&fp=ios##.𖥔
 DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&path=%2Forigin%2F246825491%2Ffetch&packetEncoding=xudp&sni=files-qzgs.login.opendns.stream&encryption=none&fp=qq##.𖥔
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&path=%2Forigin%2F246825491%2Ffetch&packetEncoding=xudp&sni=files-qzgs.login.opendns.stream&encryption=none&fp=safari##.𖥔
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&sni=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&alpn=http%252F1.1&fp=android##.𖥔
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&sni=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&alpn=http%252F1.1&fp=edge##.𖥔
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&sni=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&alpn=http%252F1.1&fp=firefox##.𖥔
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&sni=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&alpn=http%252F1.1&fp=ios##.𖥔
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&sni=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&alpn=http%252F1.1&fp=safari##.𖥔
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@193.32.200.61:9889?security=reality&sni=dl.google.com&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=android##.𖥔
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@193.32.200.61:9889?security=reality&sni=dl.google.com&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=chrome##.𖥔
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@193.32.200.61:9889?security=reality&sni=dl.google.com&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=ios##.𖥔
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@193.32.200.61:9889?security=reality&sni=dl.google.com&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=qq##.𖥔
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@193.32.200.61:9889?security=reality&sni=dl.google.com&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=safari##.𖥔
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@5.42.121.114:8881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&type=grpc&serviceName=grpc-tunnel&fp=android##🇪🇪
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@5.42.121.114:8881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&type=grpc&serviceName=grpc-tunnel&fp=edge##🇪🇪
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@5.42.121.114:8881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&type=grpc&serviceName=grpc-tunnel&fp=firefox##🇪🇪
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@5.42.121.114:8881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&type=grpc&serviceName=grpc-tunnel&fp=qq##🇪🇪
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@5.42.121.114:8881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&type=grpc&serviceName=grpc-tunnel&fp=safari##🇪🇪
-DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?security=tls&type=xhttp&path=%2F&host=mama1472.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=mama1472.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&fp=ios##🇫🇷
-DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?security=tls&type=xhttp&path=%2F&host=mama1472.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=mama1472.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&fp=qq##🇫🇷
-DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?security=tls&type=xhttp&path=%2F&host=mama1472.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=mama1472.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&fp=safari##🇫🇷
-DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?security=tls&type=xhttp&path=%2F&host=mama1472.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=mama1472.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&fp=android##🇫🇷
+DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&sni=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&alpn=http%2525252F1.1&fp=ios##.𖥔
+DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&sni=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&alpn=http%25252F1.1&fp=qq##.𖥔
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@game.vividesk.org:443?encryption=none&path=%2Fmatch%2Fb6ac11a0%2F&security=tls&sni=game.vividesk.org&type=ws&fp=firefox##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r1.pythonmakemigreat.wiki:8443?encryption=none&type=xhttp&security=reality&sni=assets.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&path=%2F&host=fl-b2.golangwikito.cfd&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&fp=qq##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r2.pythonmakemigreat.wiki:8443?encryption=none&type=xhttp&security=reality&sni=assets.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&fp=firefox&spx=/&path=/&host=fl-b2.golangwikito.cfd&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D##.𖥔
+DROP duplicate :: vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=firefox##🇧🇪
+DROP duplicate :: vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=ios##🇧🇪
+DROP duplicate :: vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=random##🇧🇪
+DROP duplicate :: vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=safari##🇧🇪
+DROP duplicate :: vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&alpn=h2,http/1.1&fp=qq&packetEncoding=xudp##🇧🇪
+DROP duplicate :: vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=edge##🇧🇪
+DROP duplicate :: vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=firefox##🇧🇪
+DROP duplicate :: vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=ios##🇧🇪
+DROP duplicate :: vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=random##🇧🇪
+DROP duplicate :: vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=safari##🇧🇪
+DROP duplicate :: vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?security=tls&flow=xtls-rprx-vision&fp=qq&sni=oao.sdohnite.org##🇧🇪
+DROP duplicate :: vless://7dd69047-047e-422e-a2ba-ed773c34fd1a@37.18.15.127:444?encryption=none&type=grpc&security=reality&sni=passport.yandex.ru&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=firefox&serviceName=grpc##🇧🇬
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r9.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&sni=stream.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&fp=safari##🇫🇮
+DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.178:443?security=tls&type=xhttp&path=%2F&host=19.baklajann.ru&sni=19.baklajann.ru&fp=chrome&mode=auto&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%224%22%2C%22maxConcurrency%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&encryption=none##🇫🇷
+DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.178:443?security=tls&type=xhttp&path=%2F&host=mama544.baklajann.ru&sni=mama544.baklajann.ru&fp=chrome&mode=auto&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%224%22%2C%22maxConcurrency%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&encryption=none##🇫🇷
+DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?&security=tls&fp=chrome&alpn=h3%2Ch2%2Chttp%2F1.1&sni=mama1472.baklajann.ru&type=xhttp##🇫🇷
+DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&host=mama1472.baklajann.ru&mode=auto&path=%2F&security=tls&sni=mama1472.baklajann.ru&type=xhttp&fp=edge##🇫🇷
+DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&host=mama1472.baklajann.ru&mode=auto&path=%2F&security=tls&sni=mama1472.baklajann.ru&type=xhttp&fp=firefox##🇫🇷
+DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&host=mama1472.baklajann.ru&mode=auto&path=%2F&security=tls&sni=mama1472.baklajann.ru&type=xhttp&fp=ios##🇫🇷
+DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&host=mama1472.baklajann.ru&mode=auto&path=%2F&security=tls&sni=mama1472.baklajann.ru&type=xhttp&fp=safari##🇫🇷
+DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?encryption=none&security=tls&sni=mama1472.baklajann.ru&fp=chrome&type=xhttp&path=/&host=mama1472.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D##🇫🇷
 DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?security=tls&type=xhttp&path=%2F&host=mama1472.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=mama1472.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&fp=chrome##🇫🇷
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%25252F1.1&fp=android##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%25252F1.1&fp=chrome##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%25252F1.1&fp=qq##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%252F1.1&fp=firefox##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?type=ws&headerType=none&security=tls&encryption=none&sni=sw-api.telemetryapi.org&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=edge##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?type=ws&security=tls&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&host=sw-api.telemetryapi.org&fp=chrome##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?type=ws&security=tls&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&host=sw-api.telemetryapi.org&fp=safari##🇩🇪
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@95.129.236.239:443?encryption=none&host=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&security=tls&sni=files-qzgs.login.opendns.stream&type=ws&fp=firefox##🇩🇪
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&sni=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&host=files-qzgs.login.opendns.stream&fp=safari##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?encryption=none&host=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&security=tls&sni=sw-api.telemetryapi.org&type=ws&fp=android##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?encryption=none&host=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&security=tls&sni=sw-api.telemetryapi.org&type=ws&fp=chrome##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?encryption=none&host=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&security=tls&sni=sw-api.telemetryapi.org&type=ws&fp=edge##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?encryption=none&host=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&security=tls&sni=sw-api.telemetryapi.org&type=ws&fp=firefox##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?encryption=none&host=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&security=tls&sni=sw-api.telemetryapi.org&type=ws&fp=ios##🇩🇪
+DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?security=tls&type=xhttp&path=%2F&host=mama1472.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=mama1472.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&fp=qq##🇫🇷
+DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?security=tls&type=xhttp&path=%2F&host=mamafrance.baklajann.ru&sni=mamafrance.baklajann.ru&fp=chrome&mode=auto&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%224%22%2C%22maxConcurrency%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&encryption=none##🇫🇷
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?&security=tls&fp=qq&alpn=http%2F1.1&sni=sw-api.telemetryapi.org&type=ws&headerType=&host=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?encryption=none&fp=edge&host=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&security=tls&sni=sw-api.telemetryapi.org&type=ws##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?encryption=none&fp=qq&host=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&security=tls&sni=sw-api.telemetryapi.org&type=ws##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?security=tls&alpn=http%2F1.1&sni=sw-api.telemetryapi.org&type=ws&headerType=&host=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=chrome##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?encryption=none&security=tls&sni=sw-api.telemetryapi.org&fp=firefox&alpn=http%2F1.1&insecure=0&allowInsecure=0&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect##🇩🇪
 DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%25252F1.1&fp=edge##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%25252F1.1&fp=safari##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%25252F1.1&fp=firefox##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%25252F1.1&fp=ios##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%25252F1.1&fp=qq##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%252F1.1##🇩🇪
 DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%252F1.1&fp=android##🇩🇪
 DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%252F1.1&fp=edge##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%252F1.1&fp=ios##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%252F1.1&fp=firefox##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%252F1.1&fp=ios&encryption=none##🇩🇪
 DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%252F1.1&fp=qq##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=android##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=edge##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=firefox##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?security=tls&type=ws&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=qq##🇩🇪
 DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?type=ws&headerType=none&security=tls&encryption=none&sni=sw-api.telemetryapi.org&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=android##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?type=ws&headerType=none&security=tls&encryption=none&sni=sw-api.telemetryapi.org&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=chrome##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?type=ws&headerType=none&security=tls&encryption=none&sni=sw-api.telemetryapi.org&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=firefox##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?type=ws&headerType=none&security=tls&encryption=none&sni=sw-api.telemetryapi.org&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=ios##🇩🇪
 DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?type=ws&headerType=none&security=tls&encryption=none&sni=sw-api.telemetryapi.org&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&fp=qq##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?type=ws&security=tls&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&host=sw-api.telemetryapi.org&fp=firefox##🇩🇪
-DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?type=ws&security=tls&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&host=sw-api.telemetryapi.org&fp=ios##🇩🇪
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?type=ws&security=tls&sni=sw-api.telemetryapi.org&fp=firefox&path=/api/v2/client/session/connect&host=sw-api.telemetryapi.org##🇩🇪
 DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?type=ws&security=tls&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&host=sw-api.telemetryapi.org&fp=qq##🇩🇪
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&sni=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&host=files-qzgs.login.opendns.stream&fp=android##🇩🇪
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&sni=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&host=files-qzgs.login.opendns.stream&fp=chrome##🇩🇪
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&sni=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&host=files-qzgs.login.opendns.stream&fp=firefox##🇩🇪
-DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&sni=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&host=files-qzgs.login.opendns.stream&fp=ios##🇩🇪
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@37.235.152.142:9892?type=grpc&security=reality&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sni=dl.google.com&serviceName=grpc-tunnel&fp=chrome##🇮🇹
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@37.235.152.142:9892?type=grpc&security=reality&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sni=dl.google.com&serviceName=grpc-tunnel&fp=edge##🇮🇹
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@37.235.152.142:9892?type=grpc&security=reality&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sni=dl.google.com&serviceName=grpc-tunnel&fp=qq##🇮🇹
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@37.235.152.142:9892?type=grpc&security=reality&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sni=dl.google.com&serviceName=grpc-tunnel&fp=safari##🇮🇹
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@37.235.152.142:9892?type=grpc&security=reality&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sni=dl.google.com&serviceName=grpc-tunnel&fp=android##🇮🇹
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.236:9882?security=reality&sni=dl.google.com&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&sid=aa&type=grpc&serviceName=grpc-tunnel&fp=chrome##🇰🇿
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.236:9882?security=reality&sni=dl.google.com&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&sid=aa&type=grpc&serviceName=grpc-tunnel&fp=edge##🇰🇿
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.236:9882?security=reality&sni=dl.google.com&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&sid=aa&type=grpc&serviceName=grpc-tunnel&fp=firefox##🇰🇿
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.236:9882?security=reality&sni=dl.google.com&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&sid=aa&type=grpc&serviceName=grpc-tunnel&fp=ios##🇰🇿
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.236:9882?security=reality&sni=dl.google.com&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&sid=aa&type=grpc&serviceName=grpc-tunnel&fp=qq##🇰🇿
-DROP duplicate :: vless://c95e5004-5e09-2710-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=firefox##🇵🇱
-DROP duplicate :: vless://c95e5004-5e09-2710-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=android##🇵🇱
-DROP duplicate :: vless://c95e5004-5e09-2710-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=chrome##🇵🇱
-DROP duplicate :: vless://c95e5004-5e09-2710-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=edge##🇵🇱
-DROP duplicate :: vless://c95e5004-5e09-2710-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=qq##🇵🇱
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@37.235.152.164:9889?type=grpc&security=reality&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sni=dl.google.com&serviceName=grpc-tunnel&fp=android##🇷🇸
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@37.235.152.164:9889?type=grpc&security=reality&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sni=dl.google.com&serviceName=grpc-tunnel&fp=edge##🇷🇸
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@37.235.152.164:9889?type=grpc&security=reality&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sni=dl.google.com&serviceName=grpc-tunnel&fp=firefox##🇷🇸
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@37.235.152.164:9889?type=grpc&security=reality&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sni=dl.google.com&serviceName=grpc-tunnel&fp=qq##🇷🇸
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@37.235.152.164:9889?type=grpc&security=reality&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sni=dl.google.com&serviceName=grpc-tunnel&fp=safari##🇷🇸
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.113:9872?security=reality&sni=dl.google.com&pbk=sm3E3hjmT6_Gmg_O9rBz4nfXYrHpnl6-LvcCp6T6_xc&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=chrome##🇸🇪
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.113:9872?security=reality&sni=dl.google.com&pbk=sm3E3hjmT6_Gmg_O9rBz4nfXYrHpnl6-LvcCp6T6_xc&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=edge##🇸🇪
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.113:9872?security=reality&sni=dl.google.com&pbk=sm3E3hjmT6_Gmg_O9rBz4nfXYrHpnl6-LvcCp6T6_xc&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=firefox##🇸🇪
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.113:9872?security=reality&sni=dl.google.com&pbk=sm3E3hjmT6_Gmg_O9rBz4nfXYrHpnl6-LvcCp6T6_xc&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=ios##🇸🇪
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.113:9872?security=reality&sni=dl.google.com&pbk=sm3E3hjmT6_Gmg_O9rBz4nfXYrHpnl6-LvcCp6T6_xc&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=qq##🇸🇪
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.173:9872?security=reality&sni=dl.google.com&pbk=sm3E3hjmT6_Gmg_O9rBz4nfXYrHpnl6-LvcCp6T6_xc&sid=aa&type=grpc&serviceName=grpc-tunnel&fp=android##🇸🇪
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.173:9872?security=reality&sni=dl.google.com&pbk=sm3E3hjmT6_Gmg_O9rBz4nfXYrHpnl6-LvcCp6T6_xc&sid=aa&type=grpc&serviceName=grpc-tunnel&fp=chrome##🇸🇪
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.173:9872?security=reality&sni=dl.google.com&pbk=sm3E3hjmT6_Gmg_O9rBz4nfXYrHpnl6-LvcCp6T6_xc&sid=aa&type=grpc&serviceName=grpc-tunnel&fp=edge##🇸🇪
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.173:9872?security=reality&sni=dl.google.com&pbk=sm3E3hjmT6_Gmg_O9rBz4nfXYrHpnl6-LvcCp6T6_xc&sid=aa&type=grpc&serviceName=grpc-tunnel&fp=qq##🇸🇪
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.173:9872?security=reality&sni=dl.google.com&pbk=sm3E3hjmT6_Gmg_O9rBz4nfXYrHpnl6-LvcCp6T6_xc&sid=aa&type=grpc&serviceName=grpc-tunnel&fp=safari##🇸🇪
-DROP duplicate :: vless://c95e5004-5e09-32c8-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=firefox##🇸🇪
-DROP duplicate :: vless://c95e5004-5e09-32c8-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=chrome##🇸🇪
-DROP duplicate :: vless://c95e5004-5e09-32c8-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=edge##🇸🇪
-DROP duplicate :: vless://c95e5004-5e09-32c8-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=ios##🇸🇪
-DROP duplicate :: vless://c95e5004-5e09-32c8-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=qq##🇸🇪
-DROP duplicate :: vless://c95e5004-5e09-1f40-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=qq##🇳🇱
-DROP duplicate :: vless://c95e5004-5e09-1f40-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=android##🇳🇱
-DROP duplicate :: vless://c95e5004-5e09-1f40-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=edge##🇳🇱
-DROP duplicate :: vless://c95e5004-5e09-1f40-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=firefox##🇳🇱
-DROP duplicate :: vless://c95e5004-5e09-1f40-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=ios##🇳🇱
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.236:9873?security=reality&sni=dl.google.com&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=chrome##🇺🇸
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.236:9873?security=reality&sni=dl.google.com&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=edge##🇺🇸
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.236:9873?security=reality&sni=dl.google.com&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=firefox##🇺🇸
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.236:9873?security=reality&sni=dl.google.com&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=ios##🇺🇸
-DROP duplicate :: vless://e460e7b2-a146-4468-87ed-52510b2caae6@72.56.32.236:9873?security=reality&sni=dl.google.com&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=qq##🇺🇸
+DROP duplicate :: vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?type=ws&security=tls&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&host=sw-api.telemetryapi.org&fp=safari##🇩🇪
+DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@95.129.236.239:443?encryption=none&host=files-qzgs.login.opendns.stream&path=%2Forigin%2F246825491%2Ffetch&security=tls&sni=files-qzgs.login.opendns.stream&type=ws&fp=ios##🇩🇪
+DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?encryption=none&security=tls&type=ws&path=%2Forigin%2F246825491%2Ffetch&sni=files-qzgs.login.opendns.stream&alpn=http%2F1.1&fp=firefox##🇩🇪
+DROP duplicate :: vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?security=tls&type=ws&path=%2Forigin%2F246825491%2Ffetch&packetEncoding=xudp&sni=files-qzgs.login.opendns.stream&encryption=none&fp=firefox##🇩🇪
+DROP duplicate :: vless://68c4dea9-6919-49dd-b440-2a2f3daed4b8@87.228.33.73:443?encryption=none&fp=firefox&host=api-vk.qrkassa.click&path=%2Fclient%2Fevents%2Feaa64d6c24f0%2F&security=tls&sni=api-vk.qrkassa.click&type=ws##🇩🇪
+DROP duplicate :: vless://68c4dea9-6919-49dd-b440-2a2f3daed4b8@87.228.33.73:443?security=tls&sni=api-vk.qrkassa.click&alpn=http%2F1.1&fp=firefox&type=ws&host=api-vk.qrkassa.click&path=%2Fclient%2Fevents%2Feaa64d6c24f0%2F&encryption=none##🇩🇪
+DROP duplicate :: vless://c95e5004-5e09-1068-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=edge##🇭🇺
+DROP duplicate :: vless://c95e5004-5e09-1068-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=firefox##🇭🇺
+DROP duplicate :: vless://c95e5004-5e09-1068-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=ios##🇭🇺
+DROP duplicate :: vless://c95e5004-5e09-1068-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=safari##🇭🇺
+DROP duplicate :: vless://c95e5004-5e09-1068-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=edge##🇭🇺
+DROP duplicate :: vless://c95e5004-5e09-1068-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=firefox##🇭🇺
+DROP duplicate :: vless://c95e5004-5e09-1068-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=ios##🇭🇺
+DROP duplicate :: vless://c95e5004-5e09-1068-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=random##🇭🇺
+DROP duplicate :: vless://c95e5004-5e09-1068-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=safari##🇭🇺
+DROP duplicate :: vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?security=tls&type=xhttp&path=%2F&host=51.baklajann.ru&sni=51.baklajann.ru&fp=chrome&mode=auto&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%224%22%2C%22maxConcurrency%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&encryption=none##🇵🇱
+DROP duplicate :: vless://c95e5004-5e09-02bc-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&headerType=none&security=tls&sni=oao.sdohnite.org&type=tcp&fp=ios##🇪🇸
+DROP duplicate :: vless://c95e5004-5e09-02bc-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&headerType=none&security=tls&sni=oao.sdohnite.org&type=tcp&fp=random##🇪🇸
+DROP duplicate :: vless://c95e5004-5e09-02bc-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&headerType=none&security=tls&sni=oao.sdohnite.org&type=tcp&fp=safari##🇪🇸
+DROP duplicate :: vless://c95e5004-5e09-02bc-8f97-1175e96edb3c@82.148.14.107:52006?encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&alpn=h2%2Chttp%2F1.1&fp=firefox&type=tcp&headerType=none##🇪🇸
+DROP duplicate :: vless://c95e5004-5e09-02bc-8f97-1175e96edb3c@82.148.14.107:52006?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=oao.sdohnite.org##🇪🇸
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@168.113.141.128:443?path=%2Fmatch%2Fb6ac11a0%2F&security=tls&sni=game.vividesk.org&type=ws&fp=edge##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@168.113.141.128:443?path=%2Fmatch%2Fb6ac11a0%2F&security=tls&sni=game.vividesk.org&type=ws&fp=random##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@168.113.141.128:443?path=%2Fmatch%2Fb6ac11a0%2F&security=tls&sni=game.vividesk.org&type=ws&fp=safari##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@game.vividesk.org:443?encryption=none&path=%2Fmatch%2Fb6ac11a0%2F&security=tls&sni=game.vividesk.org&type=ws&fp=random##🇳🇱
+DROP duplicate :: vless://d3284dfb-5398-4ad1-8604-458719a9f4c6@195.208.119.66:443?type=grpc&security=tls&fp=firefox&sni=v6.rurugogo.globalinetforallalwaysandneverbanyoubelieveme.com&mode=gun&serviceName=v6-rurugogo-globalinetforallalwaysandneverbanyoubelieveme-com##🇳🇱
+DROP duplicate :: vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@nl.alpheratzz.org:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v1-6b09ce88.vmagnum.win&alpn=h2&fp=firefox##🇳🇱
+DROP duplicate :: vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@nl.alpheratzz.org:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v1-6b09ce88.vmagnum.win&alpn=h2&fp=ios##🇳🇱
+DROP duplicate :: vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@nl.alpheratzz.org:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v1-6b09ce88.vmagnum.win&alpn=h2&fp=qq##🇳🇱
+DROP duplicate :: vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@nl.alpheratzz.org:8443?&security=tls&flow=xtls-rprx-vision&fp=firefox&alpn=h2&sni=api-v1-6b09ce88.vmagnum.win&type=tcp&headerType=none&host=nl.alpheratzz.org&path=%2F##🇳🇱
+DROP duplicate :: vless://f292f543-0e0c-4e36-9b38-970c50dac445@159.194.197.39:8443?type=grpc&security=tls&fp=firefox&sni=v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com&mode=gun&serviceName=v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@213.219.213.211:443?path=%2Fmatch%2F09b29cd7%2F&security=tls&sni=play.vividesk.org&type=ws&fp=firefox##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@213.219.213.211:443?path=%2Fmatch%2F09b29cd7%2F&security=tls&sni=play.vividesk.org&type=ws&fp=ios##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@213.219.213.211:443?path=%2Fmatch%2F09b29cd7%2F&security=tls&sni=play.vividesk.org&type=ws&fp=safari##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@play.vividesk.org:443?encryption=none&path=%2Fmatch%2F09b29cd7%2F&security=tls&sni=play.vividesk.org&type=ws&fp=edge##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@play.vividesk.org:443?encryption=none&path=%2Fmatch%2F09b29cd7%2F&security=tls&sni=play.vividesk.org&type=ws&fp=ios##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@play.vividesk.org:443?encryption=none&path=%2Fmatch%2F09b29cd7%2F&security=tls&sni=play.vividesk.org&type=ws&fp=random##🇳🇱
+DROP duplicate :: vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@play.vividesk.org:443?encryption=none&path=%2Fmatch%2F09b29cd7%2F&security=tls&sni=play.vividesk.org&type=ws&fp=safari##🇳🇱
+DROP duplicate :: vless://1daae214-7786-571c-a6d4-3bc121d16bb8@176.123.162.16:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ozon.ru&pbk=6JPjorFNHT35zrmjeISoPcTzhvmOv2HhxcTUNqGHMhU&sid=ff8a8db4&fp=qq##🇬🇧
+DROP duplicate :: vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?security=tls&serviceName=01ef4cdceb3b3439&sni=rowan-quay.cdn.cachefleet.com&type=grpc&fp=edge##🌐
+DROP duplicate :: vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?type=grpc&security=tls&fp=chrome&sni=rowan-quay.cdn.cachefleet.com&serviceName=01ef4cdceb3b3439##🌐
+DROP duplicate :: vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?type=grpc&security=tls&sni=rowan-quay.cdn.cachefleet.com&serviceName=01ef4cdceb3b3439&fp=android##🌐
+DROP duplicate :: vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?type=grpc&security=tls&sni=rowan-quay.cdn.cachefleet.com&serviceName=01ef4cdceb3b3439&fp=qq##🌐
+DROP duplicate :: vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?type=grpc&security=tls&sni=rowan-quay.cdn.cachefleet.com&serviceName=01ef4cdceb3b3439&fp=safari##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&type=raw##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?flow=xtls-rprx-vision&headerType=none&host=46.243.235.172&path=%2F&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&type=tcp&fp=safari##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.205:8443?encryption=none&flow=xtls-rprx-vision&pbk=o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw&security=reality&sid=4c2f8435d7555b76&sni=support.helpscenter.xyz&type=tcp&fp=ios##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.205:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=support.helpscenter.xyz&pbk=o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw&sid=4c2f8435d7555b76&fp=qq##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?&security=reality&flow=xtls-rprx-vision&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&sid=4a8bb8586111eb8d&fp=chrome&sni=46.243.235.172&type=tcp&headerType=none&path=%2F##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?flow=xtls-rprx-vision&headerType=none&host=46.243.235.172&path=%2F&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&type=tcp&fp=edge##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?flow=xtls-rprx-vision&headerType=none&host=46.243.235.172&path=%2F&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&type=tcp&fp=ios##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?flow=xtls-rprx-vision&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&fp=edge##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?flow=xtls-rprx-vision&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&fp=ios##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?flow=xtls-rprx-vision&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&fp=random##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?flow=xtls-rprx-vision&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&security=reality&sid=4a8bb8586111eb8d&sni=46.243.235.172&fp=safari##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?security=reality&flow=xtls-rprx-vision&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&sid=4a8bb8586111eb8d&fp=firefox&sni=46.243.235.172&type=tcp&headerType=none&host=46.243.235.172&path=/##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.172:443?type=tcp&security=reality&fp=firefox&pbk=OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho&sid=4a8bb8586111eb8d&flow=xtls-rprx-vision##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.205:8443?encryption=none&flow=xtls-rprx-vision&pbk=o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw&security=reality&sid=4c2f8435d7555b76&sni=support.helpscenter.xyz&type=tcp&fp=firefox##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.205:8443?encryption=none&flow=xtls-rprx-vision&pbk=o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw&security=reality&sid=4c2f8435d7555b76&sni=support.helpscenter.xyz&type=tcp&fp=random##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.205:8443?encryption=none&flow=xtls-rprx-vision&pbk=o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw&security=reality&sid=4c2f8435d7555b76&sni=support.helpscenter.xyz&type=tcp&fp=safari##🌐
+DROP duplicate :: vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.205:8443?flow=xtls-rprx-vision&pbk=o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw&security=reality&sid=4c2f8435d7555b76&sni=support.helpscenter.xyz&type=tcp&fp=edge##🌐
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: #profile-title:🍏 CID VPN 🍏
@@ -380,8 +410,8 @@ DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzRiNWQ5NDA0Yjc
 DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMDQyNDNkOGE0MTBmNGU1NDAxM2I3ZmRiNTdjNGI2ODhkOTI5YzdiNWI4OWU4NmI@estonia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Destonia.astroapps.io%3Bpat
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 22:27 (Moscow)
-DROP unsupported/blocked :: # Количество: 110
+DROP unsupported/blocked :: # Date/Time: 2026-11-30 / 09:10 (Moscow)
+DROP unsupported/blocked :: # Количество: 116
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP dead endpoint :: 184.170.131.163:443
 DROP dead endpoint :: 79.137.203.200:443
@@ -864,59 +894,75 @@ DROP dead endpoint :: 13.36.234.11:443
 DROP dead endpoint :: 138.2.89.249:443
 DROP dead endpoint :: 167.233.178.172:2087
 DROP dead endpoint :: b3cd32g.es9.h1clayd.click:443
+DROP dead endpoint :: 116.213.43.43:11103
 DROP dead endpoint :: 179.254.169.116:8443
 DROP dead endpoint :: 87.242.103.68:443
 DROP dead endpoint :: 185.200.199.122:443
 DROP dead endpoint :: 18.193.69.87:443
+DROP dead endpoint :: n3.fernstatic.com:443
 DROP dead endpoint :: cdn.weloverkn.ru:443
+DROP dead endpoint :: 188.124.47.142:443
 DROP dead endpoint :: 128.254.186.213:13337
 DROP dead endpoint :: logout.spacecdn.ir:1928
 DROP dead endpoint :: jp.777678.xyz:43812
+DROP dead endpoint :: 132.243.65.148:443
 DROP dead endpoint :: 201.34.129.176:28038
+DROP dead endpoint :: 136.234.44.18:443
+DROP dead endpoint :: lingering-fire-1fe9.vpnetwork3567.workers.dev:443
 DROP dead endpoint :: juniper.kryonix.space:443
 DROP dead endpoint :: 138.124.80.29:443
 DROP dead endpoint :: 82.202.138.238:443
 DROP dead endpoint :: 45.88.177.79:8443
 DROP dead endpoint :: 45.132.177.8:9882
 DROP dead endpoint :: 48.102.207.168:443
+DROP dead endpoint :: 178.214.125.3:443
+DROP dead endpoint :: 5.182.226.124:443
 DROP dead endpoint :: cloudehouse24.ru:8443
 DROP dead endpoint :: 91.134.39.129:443
+DROP dead endpoint :: 153.52.69.249:443
 DROP dead endpoint :: mail1.besttotaldns.com:443
-DROP dead endpoint :: dk3.sky-vault.top:443
 DROP dead endpoint :: mintleaf.moltex.click:443
 DROP dead endpoint :: 81.163.22.238:443
 DROP dead endpoint :: 51.68.221.125:443
+DROP dead endpoint :: 132.243.65.148:443
 DROP dead endpoint :: 62.109.9.14:587
+DROP dead endpoint :: route-fi-de-waicore.unrealvpn.xyz:443
 DROP dead endpoint :: 45.132.178.108:443
-DROP dead endpoint :: sienna.merlano.monster:443
 DROP dead endpoint :: 92.63.193.41:443
 DROP dead endpoint :: 48.102.214.211:443
 DROP dead endpoint :: ee.prosetupvideo.shop:443
 DROP dead endpoint :: 132.243.66.153:443
 DROP dead endpoint :: 43.159.41.66:8443
+DROP dead endpoint :: 109.172.87.68:443
 DROP dead endpoint :: lesson1.schoolpizorbz.xyz:443
 DROP dead endpoint :: bgsg2.hikigo.com:443
-DROP dead endpoint :: ycnl2-n26.subs-sosavpn.ru:443
-DROP dead endpoint :: 51.15.16.68:2053
+DROP dead endpoint :: 109.172.87.68:443
 DROP dead endpoint :: 193.188.21.253:10444
 DROP dead endpoint :: 82.40.37.115:443
-DROP dead endpoint :: 45.15.167.171:443
+DROP dead endpoint :: 136.234.179.41:443
 DROP dead endpoint :: ee.prosetupvideo.shop:443
 DROP dead endpoint :: birch.kryonix.space:443
 DROP dead endpoint :: 127.0.0.1:80
+DROP dead endpoint :: 109.172.87.68:443
+DROP dead endpoint :: go-obsh-auto-drun.keno.su:443
 DROP dead endpoint :: 82.202.142.29:9881
+DROP dead endpoint :: 136.234.44.18:443
 DROP dead endpoint :: 2.26.101.102:443
 DROP dead endpoint :: steel7.hadsvpn.com:443
 DROP dead endpoint :: mepladu.klyck.online:443
 DROP dead endpoint :: 45.132.179.172:9894
+DROP dead endpoint :: 194.77.69.113:443
 DROP dead endpoint :: leviko-de9982.shopingggg.ir:443
 DROP dead endpoint :: 89.167.80.209:443
 DROP dead endpoint :: 5.196.245.125:443
 DROP dead endpoint :: ws.quantum.vodka:1443
+DROP dead endpoint :: 157.22.190.6:443
 DROP dead endpoint :: uk-tube-01.stre4m.net:13337
 DROP dead endpoint :: 0.0.0.0:9872
+DROP dead endpoint :: 103.24.207.50:9443
 DROP dead endpoint :: 144.31.225.51:443
 DROP dead endpoint :: 195.209.208.242:443
+DROP dead endpoint :: 104.171.139.172:443
 DROP dead endpoint :: 193.163.203.170:443
 DROP dead endpoint :: 2.26.204.46:31001
 DROP dead endpoint :: 195.63.138.212:16443
@@ -925,22 +971,28 @@ DROP dead endpoint :: 88.119.176.54:443
 DROP dead endpoint :: 132.243.66.159:443
 DROP dead endpoint :: cloud-de01.dynv6.net:443
 DROP dead endpoint :: leviko-de5717.shopingggg.ir:443
+DROP dead endpoint :: 164.5.224.214:443
+DROP dead endpoint :: 109.172.87.68:443
+DROP dead endpoint :: 109.172.87.68:443
 DROP dead endpoint :: 45.132.179.90:443
-DROP dead endpoint :: de-04.avroraservice.online:8443
 DROP dead endpoint :: 178.218.198.55:443
 DROP dead endpoint :: c9a07.tornadonext.com:443
 DROP dead endpoint :: cloudehouse24.ru:8443
+DROP dead endpoint :: 89.37.192.226:443
+DROP dead endpoint :: 9.247.54.226:443
 DROP dead endpoint :: 45.132.176.63:9881
 DROP dead endpoint :: 84.32.154.74:443
+DROP dead endpoint :: 89.37.192.226:443
+DROP dead endpoint :: 65.109.197.143:443
 DROP dead endpoint :: uk-tube-01.stre4m.net:13337
 DROP dead endpoint :: lesson4.schoolpizorbz.xyz:443
 DROP dead endpoint :: 45.150.195.19:443
 DROP dead endpoint :: 45.132.179.172:9872
-DROP dead endpoint :: sos.zompen.ir:2087
 DROP dead endpoint :: leviko-hk5202.shopingggg.ir:31001
 DROP dead endpoint :: leviko-gr9245.shopingggg.ir:443
 DROP dead endpoint :: cdn19.sharfvpn.top:443
 DROP dead endpoint :: b3cd32g.es9.h1clayd.click:443
+DROP dead endpoint :: 109.172.87.68:443
 DROP dead endpoint :: 168.113.252.93:9892
 DROP dead endpoint :: 176.108.244.162:443
 DROP dead endpoint :: 88.218.170.118:443
@@ -951,6 +1003,7 @@ DROP dead endpoint :: cloudehouse24.ru:8443
 DROP dead endpoint :: muddy-frost-4e2d.vpnetwork3567.workers.dev:443
 DROP dead endpoint :: 48.102.133.140:443
 DROP dead endpoint :: 193.124.66.172:443
+DROP dead endpoint :: 109.71.247.196:8443
 DROP dead endpoint :: 186.246.13.65:443
 DROP dead endpoint :: 176.108.245.73:443
 DROP dead endpoint :: lesson12.schoolpizorbz.xyz:443
@@ -967,14 +1020,19 @@ DROP dead endpoint :: 201.4.100.25:5443
 DROP dead endpoint :: deca1.ggdrops.cc:443
 DROP dead endpoint :: 212.127.91.79:443
 DROP dead endpoint :: leviko-se4581.shopingggg.ir:48115
+DROP dead endpoint :: n3.fernstatic.com:443
 DROP dead endpoint :: 193.188.21.253:10444
+DROP dead endpoint :: jp2game.xyy123.win:443
 DROP dead endpoint :: 144.34.238.191:43812
+DROP dead endpoint :: 94.249.225.65:443
 DROP dead endpoint :: lesson10.schoolpizorbz.xyz:443
 DROP dead endpoint :: 94.183.195.245:8452
 DROP dead endpoint :: 128.254.186.80:13337
 DROP dead endpoint :: 81.163.22.118:443
 DROP dead endpoint :: 89.167.80.209:443
 DROP dead endpoint :: 176.108.245.230:9871
+DROP dead endpoint :: lingering-fire-1fe9.vpnetwork3567.workers.dev:443
+DROP dead endpoint :: 153.51.174.93:443
 DROP dead endpoint :: cloudehouse24.ru:8443
 DROP dead endpoint :: lesson14.schoolpizorbz.xyz:443
 DROP dead endpoint :: ee.prosetupvideo.shop:443
@@ -988,38 +1046,46 @@ DROP dead endpoint :: zorvik.klyck.online:443
 DROP dead endpoint :: muddy-frost-4e2d.vpnetwork3567.workers.dev:443
 DROP dead endpoint :: 45.10.43.219:8443
 DROP dead endpoint :: 153.52.155.235:443
+DROP dead endpoint :: x.m-90.xyz:443
 DROP dead endpoint :: uk-tube-01.stre4m.net:13337
 DROP dead endpoint :: 144.31.131.73:443
 DROP dead endpoint :: 50.7.95.230:443
 DROP dead endpoint :: nl-07.avroraservice.online:8443
 DROP dead endpoint :: uk-tube-01.stre4m.net:13337
+DROP dead endpoint :: 213.165.39.134:443
+DROP dead endpoint :: 178.214.125.3:443
 DROP dead endpoint :: ee-b1.prosetupvideo.shop:443
 DROP dead endpoint :: 195.63.138.212:9444
-DROP dead endpoint :: lesson11.schoolpizorbz.xyz:443
 DROP dead endpoint :: 48.102.229.114:443
 DROP dead endpoint :: 127.0.0.1:80
 DROP dead endpoint :: 132.243.67.190:443
+DROP dead endpoint :: lingering-fire-1fe9.vpnetwork3567.workers.dev:443
 DROP dead endpoint :: 167.233.178.172:2053
 DROP dead endpoint :: 132.243.67.190:443
+DROP dead endpoint :: lingering-fire-1fe9.vpnetwork3567.workers.dev:443
 DROP dead endpoint :: 94.183.195.245:8454
 DROP dead endpoint :: hssvideo.fantoff.online:443
+DROP dead endpoint :: 109.172.87.68:443
 DROP dead endpoint :: 176.108.240.65:9892
 DROP dead endpoint :: 195.63.138.212:10444
 DROP dead endpoint :: 2.29.62.181:443
-DROP dead endpoint :: de-04.avroraservice.online:8443
 DROP dead endpoint :: 89.167.80.209:443
 DROP dead endpoint :: 128.254.186.190:13337
+DROP dead endpoint :: 109.172.87.68:443
 DROP dead endpoint :: 167.235.206.94:9443
 DROP dead endpoint :: mojif.fusetea.ir:1080
 DROP dead endpoint :: 13.143.187.220:443
+DROP dead endpoint :: go-obsh-auto-drun.keno.su:443
 DROP dead endpoint :: 116.202.179.200:8443
+DROP dead endpoint :: 194.77.69.113:443
 DROP dead endpoint :: uk-tube-01.stre4m.net:13337
 DROP dead endpoint :: 81.163.22.118:443
 DROP dead endpoint :: 194.34.132.138:443
 DROP dead endpoint :: 144.124.246.61:8442
-DROP dead endpoint :: sandstone.gerqix.online:443
+DROP dead endpoint :: lingering-fire-1fe9.vpnetwork3567.workers.dev:443
 DROP dead endpoint :: us-05.avroraservice.online:8443
 DROP dead endpoint :: 109.71.247.170:443
+DROP dead endpoint :: jp2music.xyy123.win:443
 DROP dead endpoint :: pl-b1.golangwikito.cfd:443
 DROP dead endpoint :: library.falmero.store:443
 DROP dead endpoint :: 185.71.216.177:2092
@@ -1030,34 +1096,42 @@ DROP dead endpoint :: 213.165.53.128:8443
 DROP dead endpoint :: 45.194.66.30:443
 DROP dead endpoint :: lesson15.schoolpizorbz.xyz:443
 DROP dead endpoint :: md4.sky-vault.top:443
-DROP dead endpoint :: lesson13.schoolpizorbz.xyz:443
 DROP dead endpoint :: plnext-01.avroraservice.online:8443
 DROP dead endpoint :: uk-tube-01.stre4m.net:13337
-DROP dead endpoint :: se-sto1.connect.accessboy.com:443
+DROP dead endpoint :: 109.172.87.68:443
 DROP dead endpoint :: 90e13.lecomain.com:443
-DROP dead endpoint :: hk3n.wxgqlfx.vip:35193
 DROP dead endpoint :: 45.91.8.180:443
 DROP dead endpoint :: 132.243.67.190:443
 DROP dead endpoint :: 0.0.0.0:1
 DROP dead endpoint :: b9dd0.lumariqis.com:443
+DROP dead endpoint :: 217.60.148.73:443
 DROP dead endpoint :: 185.255.115.96:443
-DROP dead endpoint :: hazel.kryonix.space:443
-DROP dead endpoint :: sedge.filnex.baby:443
+DROP dead endpoint :: lingering-fire-1fe9.vpnetwork3567.workers.dev:443
 DROP dead endpoint :: 87.121.105.208:443
 DROP dead endpoint :: cloudehouse24.ru:8443
 DROP dead endpoint :: 84.54.47.216:443
-DROP dead endpoint :: starlink-ft.251313.xyz:443
+DROP dead endpoint :: 77.223.119.77:443
+DROP dead endpoint :: 136.234.44.18:443
+DROP dead endpoint :: 5.181.156.92:8443
+DROP dead endpoint :: 188.124.47.142:443
 DROP dead endpoint :: 82.148.241.246:8443
 DROP dead endpoint :: nl-07.avroraservice.online:8443
 DROP dead endpoint :: 176.108.245.131:9880
+DROP dead endpoint :: 138.199.158.105:443
 DROP dead endpoint :: cloudehouse24.ru:8443
 DROP dead endpoint :: 164.5.224.215:61374
 DROP dead endpoint :: 94.130.191.176:2087
+DROP dead endpoint :: e-forum-prsv-revers-prox.keno.su:443
 DROP dead endpoint :: 129.159.156.109:50160
 DROP dead endpoint :: referred-exposure-perhaps-greetings.trycloudflare.com:443
+DROP dead endpoint :: x.m-90.xyz:443
+DROP dead endpoint :: 103.24.207.50:9443
 DROP dead endpoint :: lesson6.schoolpizorbz.xyz:443
 DROP dead endpoint :: 128.254.186.57:13337
+DROP dead endpoint :: go-obsh-auto-drun.keno.su:443
+DROP dead endpoint :: 5.181.156.92:8443
 DROP dead endpoint :: 178.218.198.55:443
+DROP dead endpoint :: 213.165.39.134:443
 DROP dead endpoint :: 84.38.189.122:443
 DROP dead endpoint :: 78.159.240.93:443
 DROP dead endpoint :: leviko-se8320.shopingggg.ir:8444
@@ -1072,17 +1146,21 @@ DROP dead endpoint :: lesson3.schoolpizorbz.xyz:443
 DROP dead endpoint :: 187.54.12.146:10455
 DROP dead endpoint :: 45.194.66.30:443
 DROP dead endpoint :: cloudehouse24.ru:8443
+DROP dead endpoint :: 196.196.148.177:443
 DROP dead endpoint :: 2.26.27.146:443
 DROP dead endpoint :: vpn-hk-004.fastervpn.world:443
 DROP dead endpoint :: marginalia.gerqix.online:443
 DROP dead endpoint :: 89.167.80.209:443
 DROP dead endpoint :: lesson2.schoolpizorbz.xyz:443
 DROP dead endpoint :: lesson9.schoolpizorbz.xyz:443
+DROP dead endpoint :: 84.32.96.171:443
+DROP dead endpoint :: n3.fernstatic.com:443
 DROP dead endpoint :: 128.254.186.163:13337
 DROP dead endpoint :: 191.44.48.239:443
 DROP dead endpoint :: 18.193.69.87:443
 DROP dead endpoint :: 128.254.186.82:13337
 DROP dead endpoint :: 48.103.144.118:8443
+DROP dead endpoint :: 194.77.69.121:443
 DROP dead endpoint :: 0.0.0.0:1
 DROP dead endpoint :: 43.159.41.66:8443
 DROP dead endpoint :: fr.safepass.click:443
@@ -1266,12 +1344,30 @@ DROP dead endpoint :: lol-rou-0001.api.neuralrelay.stream:443
 DROP dead endpoint :: 167.253.153.147:443
 DROP dead endpoint :: 72.56.34.155:9443
 DROP dead endpoint :: 218.152.227.25:12000
-DROP dead endpoint :: 155.248.175.201:23169
+DROP dead endpoint :: djj.zjlo.top:23169
 DROP dead endpoint :: r4.pythonmakemigreat.wiki:8443
-DROP dead endpoint :: 37.235.152.235:9871
-DROP dead endpoint :: b3cd32g.es9.h1clayd.click:443
-DROP dead endpoint :: 5d0319t.nl7.h1clayd.click:443
-DROP dead endpoint :: 5d0319t.nl7.h1clayd.click:443
+DROP dead endpoint :: r4.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r4.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: 135.126.21.212:37812
+DROP dead endpoint :: 135.126.21.212:37813
+DROP dead endpoint :: 45.132.179.222:9882
+DROP dead endpoint :: 193.32.200.67:9871
+DROP dead endpoint :: 155.248.175.201:23169
+DROP dead endpoint :: vl-x2.qz10086.top:37998
+DROP dead endpoint :: vl-x2.qz10086.top:37998
+DROP dead endpoint :: 135.126.21.212:38812
+DROP dead endpoint :: 135.126.21.212:38813
+DROP dead endpoint :: metrics.woice.top:443
+DROP dead endpoint :: medium.com:443
+DROP dead endpoint :: medium.com:443
+DROP dead endpoint :: lifehacker.com:443
+DROP dead endpoint :: londonstockexchange.com:443
+DROP dead endpoint :: cloudflare.seeck.cn:443
+DROP dead endpoint :: cloudflare.seeck.cn:443
+DROP dead endpoint :: cloudflare.seeck.cn:443
+DROP dead endpoint :: medium.com:443
+DROP dead endpoint :: cloudflare.seeck.cn:443
+DROP dead endpoint :: cloudflare.seeck.cn:443
 DROP dead endpoint :: bg2.univesalsrv.com:443
 DROP dead endpoint :: yoy-api.bachidze.com:443
 DROP dead endpoint :: 185.126.93.225:443
@@ -1452,11 +1548,6 @@ DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
-DROP dead endpoint :: 193.32.200.61:9889
-DROP dead endpoint :: 193.32.200.61:9889
-DROP dead endpoint :: 193.32.200.61:9889
-DROP dead endpoint :: 193.32.200.61:9889
-DROP dead endpoint :: 193.32.200.61:9889
 DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
@@ -1473,40 +1564,6 @@ DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
-DROP dead endpoint :: sw-api.telemetryapi.org:443
-DROP dead endpoint :: sw-api.telemetryapi.org:443
-DROP dead endpoint :: sw-api.telemetryapi.org:443
-DROP dead endpoint :: sw-api.telemetryapi.org:443
-DROP dead endpoint :: 37.235.152.142:9892
-DROP dead endpoint :: 37.235.152.142:9892
-DROP dead endpoint :: 37.235.152.142:9892
-DROP dead endpoint :: 37.235.152.142:9892
-DROP dead endpoint :: 37.235.152.142:9892
-DROP dead endpoint :: 72.56.32.236:9882
-DROP dead endpoint :: 72.56.32.236:9882
-DROP dead endpoint :: 72.56.32.236:9882
-DROP dead endpoint :: 72.56.32.236:9882
-DROP dead endpoint :: 72.56.32.236:9882
-DROP dead endpoint :: 37.235.152.164:9889
-DROP dead endpoint :: 37.235.152.164:9889
-DROP dead endpoint :: 37.235.152.164:9889
-DROP dead endpoint :: 37.235.152.164:9889
-DROP dead endpoint :: 37.235.152.164:9889
-DROP dead endpoint :: 72.56.32.113:9872
-DROP dead endpoint :: 72.56.32.113:9872
-DROP dead endpoint :: 72.56.32.113:9872
-DROP dead endpoint :: 72.56.32.113:9872
-DROP dead endpoint :: 72.56.32.113:9872
-DROP dead endpoint :: 72.56.32.173:9872
-DROP dead endpoint :: 72.56.32.173:9872
-DROP dead endpoint :: 72.56.32.173:9872
-DROP dead endpoint :: 72.56.32.173:9872
-DROP dead endpoint :: 72.56.32.173:9872
-DROP dead endpoint :: 72.56.32.236:9873
-DROP dead endpoint :: 72.56.32.236:9873
-DROP dead endpoint :: 72.56.32.236:9873
-DROP dead endpoint :: 72.56.32.236:9873
-DROP dead endpoint :: 72.56.32.236:9873
 DROP dead endpoint :: 85.136.80.77:443
 DROP dead endpoint :: ru.fatvenv.space:8443
 DROP dead endpoint :: 85.136.81.101:8443
@@ -1697,59 +1754,75 @@ DROP dead endpoint :: 13.36.234.11:443
 DROP dead endpoint :: 138.2.89.249:443
 DROP dead endpoint :: 167.233.178.172:2087
 DROP dead endpoint :: b3cd32g.es9.h1clayd.click:443
+DROP dead endpoint :: 116.213.43.43:11103
 DROP dead endpoint :: 179.254.169.116:8443
 DROP dead endpoint :: 87.242.103.68:443
 DROP dead endpoint :: 185.200.199.122:443
 DROP dead endpoint :: 18.193.69.87:443
+DROP dead endpoint :: n3.fernstatic.com:443
 DROP dead endpoint :: cdn.weloverkn.ru:443
+DROP dead endpoint :: 188.124.47.142:443
 DROP dead endpoint :: 128.254.186.213:13337
 DROP dead endpoint :: logout.spacecdn.ir:1928
 DROP dead endpoint :: jp.777678.xyz:43812
+DROP dead endpoint :: 132.243.65.148:443
 DROP dead endpoint :: 201.34.129.176:28038
+DROP dead endpoint :: 136.234.44.18:443
+DROP dead endpoint :: lingering-fire-1fe9.vpnetwork3567.workers.dev:443
 DROP dead endpoint :: juniper.kryonix.space:443
 DROP dead endpoint :: 138.124.80.29:443
 DROP dead endpoint :: 82.202.138.238:443
 DROP dead endpoint :: 45.88.177.79:8443
 DROP dead endpoint :: 45.132.177.8:9882
 DROP dead endpoint :: 48.102.207.168:443
+DROP dead endpoint :: 178.214.125.3:443
+DROP dead endpoint :: 5.182.226.124:443
 DROP dead endpoint :: cloudehouse24.ru:8443
 DROP dead endpoint :: 91.134.39.129:443
+DROP dead endpoint :: 153.52.69.249:443
 DROP dead endpoint :: mail1.besttotaldns.com:443
-DROP dead endpoint :: dk3.sky-vault.top:443
 DROP dead endpoint :: mintleaf.moltex.click:443
 DROP dead endpoint :: 81.163.22.238:443
 DROP dead endpoint :: 51.68.221.125:443
+DROP dead endpoint :: 132.243.65.148:443
 DROP dead endpoint :: 62.109.9.14:587
+DROP dead endpoint :: route-fi-de-waicore.unrealvpn.xyz:443
 DROP dead endpoint :: 45.132.178.108:443
-DROP dead endpoint :: sienna.merlano.monster:443
 DROP dead endpoint :: 92.63.193.41:443
 DROP dead endpoint :: 48.102.214.211:443
 DROP dead endpoint :: ee.prosetupvideo.shop:443
 DROP dead endpoint :: 132.243.66.153:443
 DROP dead endpoint :: 43.159.41.66:8443
+DROP dead endpoint :: 109.172.87.68:443
 DROP dead endpoint :: lesson1.schoolpizorbz.xyz:443
 DROP dead endpoint :: bgsg2.hikigo.com:443
-DROP dead endpoint :: ycnl2-n26.subs-sosavpn.ru:443
-DROP dead endpoint :: 51.15.16.68:2053
+DROP dead endpoint :: 109.172.87.68:443
 DROP dead endpoint :: 193.188.21.253:10444
 DROP dead endpoint :: 82.40.37.115:443
-DROP dead endpoint :: 45.15.167.171:443
+DROP dead endpoint :: 136.234.179.41:443
 DROP dead endpoint :: ee.prosetupvideo.shop:443
 DROP dead endpoint :: birch.kryonix.space:443
 DROP dead endpoint :: 127.0.0.1:80
+DROP dead endpoint :: 109.172.87.68:443
+DROP dead endpoint :: go-obsh-auto-drun.keno.su:443
 DROP dead endpoint :: 82.202.142.29:9881
+DROP dead endpoint :: 136.234.44.18:443
 DROP dead endpoint :: 2.26.101.102:443
 DROP dead endpoint :: steel7.hadsvpn.com:443
 DROP dead endpoint :: mepladu.klyck.online:443
 DROP dead endpoint :: 45.132.179.172:9894
+DROP dead endpoint :: 194.77.69.113:443
 DROP dead endpoint :: leviko-de9982.shopingggg.ir:443
 DROP dead endpoint :: 89.167.80.209:443
 DROP dead endpoint :: 5.196.245.125:443
 DROP dead endpoint :: ws.quantum.vodka:1443
+DROP dead endpoint :: 157.22.190.6:443
 DROP dead endpoint :: uk-tube-01.stre4m.net:13337
 DROP dead endpoint :: 0.0.0.0:9872
+DROP dead endpoint :: 103.24.207.50:9443
 DROP dead endpoint :: 144.31.225.51:443
 DROP dead endpoint :: 195.209.208.242:443
+DROP dead endpoint :: 104.171.139.172:443
 DROP dead endpoint :: 193.163.203.170:443
 DROP dead endpoint :: 2.26.204.46:31001
 DROP dead endpoint :: 195.63.138.212:16443
@@ -1758,22 +1831,28 @@ DROP dead endpoint :: 88.119.176.54:443
 DROP dead endpoint :: 132.243.66.159:443
 DROP dead endpoint :: cloud-de01.dynv6.net:443
 DROP dead endpoint :: leviko-de5717.shopingggg.ir:443
+DROP dead endpoint :: 164.5.224.214:443
+DROP dead endpoint :: 109.172.87.68:443
+DROP dead endpoint :: 109.172.87.68:443
 DROP dead endpoint :: 45.132.179.90:443
-DROP dead endpoint :: de-04.avroraservice.online:8443
 DROP dead endpoint :: 178.218.198.55:443
 DROP dead endpoint :: c9a07.tornadonext.com:443
 DROP dead endpoint :: cloudehouse24.ru:8443
+DROP dead endpoint :: 89.37.192.226:443
+DROP dead endpoint :: 9.247.54.226:443
 DROP dead endpoint :: 45.132.176.63:9881
 DROP dead endpoint :: 84.32.154.74:443
+DROP dead endpoint :: 89.37.192.226:443
+DROP dead endpoint :: 65.109.197.143:443
 DROP dead endpoint :: uk-tube-01.stre4m.net:13337
 DROP dead endpoint :: lesson4.schoolpizorbz.xyz:443
 DROP dead endpoint :: 45.150.195.19:443
 DROP dead endpoint :: 45.132.179.172:9872
-DROP dead endpoint :: sos.zompen.ir:2087
 DROP dead endpoint :: leviko-hk5202.shopingggg.ir:31001
 DROP dead endpoint :: leviko-gr9245.shopingggg.ir:443
 DROP dead endpoint :: cdn19.sharfvpn.top:443
 DROP dead endpoint :: b3cd32g.es9.h1clayd.click:443
+DROP dead endpoint :: 109.172.87.68:443
 DROP dead endpoint :: 168.113.252.93:9892
 DROP dead endpoint :: 176.108.244.162:443
 DROP dead endpoint :: 88.218.170.118:443
@@ -1784,6 +1863,7 @@ DROP dead endpoint :: cloudehouse24.ru:8443
 DROP dead endpoint :: muddy-frost-4e2d.vpnetwork3567.workers.dev:443
 DROP dead endpoint :: 48.102.133.140:443
 DROP dead endpoint :: 193.124.66.172:443
+DROP dead endpoint :: 109.71.247.196:8443
 DROP dead endpoint :: 186.246.13.65:443
 DROP dead endpoint :: 176.108.245.73:443
 DROP dead endpoint :: lesson12.schoolpizorbz.xyz:443
@@ -1800,14 +1880,19 @@ DROP dead endpoint :: 201.4.100.25:5443
 DROP dead endpoint :: deca1.ggdrops.cc:443
 DROP dead endpoint :: 212.127.91.79:443
 DROP dead endpoint :: leviko-se4581.shopingggg.ir:48115
+DROP dead endpoint :: n3.fernstatic.com:443
 DROP dead endpoint :: 193.188.21.253:10444
+DROP dead endpoint :: jp2game.xyy123.win:443
 DROP dead endpoint :: 144.34.238.191:43812
+DROP dead endpoint :: 94.249.225.65:443
 DROP dead endpoint :: lesson10.schoolpizorbz.xyz:443
 DROP dead endpoint :: 94.183.195.245:8452
 DROP dead endpoint :: 128.254.186.80:13337
 DROP dead endpoint :: 81.163.22.118:443
 DROP dead endpoint :: 89.167.80.209:443
 DROP dead endpoint :: 176.108.245.230:9871
+DROP dead endpoint :: lingering-fire-1fe9.vpnetwork3567.workers.dev:443
+DROP dead endpoint :: 153.51.174.93:443
 DROP dead endpoint :: cloudehouse24.ru:8443
 DROP dead endpoint :: lesson14.schoolpizorbz.xyz:443
 DROP dead endpoint :: ee.prosetupvideo.shop:443
@@ -1821,38 +1906,46 @@ DROP dead endpoint :: zorvik.klyck.online:443
 DROP dead endpoint :: muddy-frost-4e2d.vpnetwork3567.workers.dev:443
 DROP dead endpoint :: 45.10.43.219:8443
 DROP dead endpoint :: 153.52.155.235:443
+DROP dead endpoint :: x.m-90.xyz:443
 DROP dead endpoint :: uk-tube-01.stre4m.net:13337
 DROP dead endpoint :: 144.31.131.73:443
 DROP dead endpoint :: 50.7.95.230:443
 DROP dead endpoint :: nl-07.avroraservice.online:8443
 DROP dead endpoint :: uk-tube-01.stre4m.net:13337
+DROP dead endpoint :: 213.165.39.134:443
+DROP dead endpoint :: 178.214.125.3:443
 DROP dead endpoint :: ee-b1.prosetupvideo.shop:443
 DROP dead endpoint :: 195.63.138.212:9444
-DROP dead endpoint :: lesson11.schoolpizorbz.xyz:443
 DROP dead endpoint :: 48.102.229.114:443
 DROP dead endpoint :: 127.0.0.1:80
 DROP dead endpoint :: 132.243.67.190:443
+DROP dead endpoint :: lingering-fire-1fe9.vpnetwork3567.workers.dev:443
 DROP dead endpoint :: 167.233.178.172:2053
 DROP dead endpoint :: 132.243.67.190:443
+DROP dead endpoint :: lingering-fire-1fe9.vpnetwork3567.workers.dev:443
 DROP dead endpoint :: 94.183.195.245:8454
 DROP dead endpoint :: hssvideo.fantoff.online:443
+DROP dead endpoint :: 109.172.87.68:443
 DROP dead endpoint :: 176.108.240.65:9892
 DROP dead endpoint :: 195.63.138.212:10444
 DROP dead endpoint :: 2.29.62.181:443
-DROP dead endpoint :: de-04.avroraservice.online:8443
 DROP dead endpoint :: 89.167.80.209:443
 DROP dead endpoint :: 128.254.186.190:13337
+DROP dead endpoint :: 109.172.87.68:443
 DROP dead endpoint :: 167.235.206.94:9443
 DROP dead endpoint :: mojif.fusetea.ir:1080
 DROP dead endpoint :: 13.143.187.220:443
+DROP dead endpoint :: go-obsh-auto-drun.keno.su:443
 DROP dead endpoint :: 116.202.179.200:8443
+DROP dead endpoint :: 194.77.69.113:443
 DROP dead endpoint :: uk-tube-01.stre4m.net:13337
 DROP dead endpoint :: 81.163.22.118:443
 DROP dead endpoint :: 194.34.132.138:443
 DROP dead endpoint :: 144.124.246.61:8442
-DROP dead endpoint :: sandstone.gerqix.online:443
+DROP dead endpoint :: lingering-fire-1fe9.vpnetwork3567.workers.dev:443
 DROP dead endpoint :: us-05.avroraservice.online:8443
 DROP dead endpoint :: 109.71.247.170:443
+DROP dead endpoint :: jp2music.xyy123.win:443
 DROP dead endpoint :: pl-b1.golangwikito.cfd:443
 DROP dead endpoint :: library.falmero.store:443
 DROP dead endpoint :: 185.71.216.177:2092
@@ -1863,34 +1956,42 @@ DROP dead endpoint :: 213.165.53.128:8443
 DROP dead endpoint :: 45.194.66.30:443
 DROP dead endpoint :: lesson15.schoolpizorbz.xyz:443
 DROP dead endpoint :: md4.sky-vault.top:443
-DROP dead endpoint :: lesson13.schoolpizorbz.xyz:443
 DROP dead endpoint :: plnext-01.avroraservice.online:8443
 DROP dead endpoint :: uk-tube-01.stre4m.net:13337
-DROP dead endpoint :: se-sto1.connect.accessboy.com:443
+DROP dead endpoint :: 109.172.87.68:443
 DROP dead endpoint :: 90e13.lecomain.com:443
-DROP dead endpoint :: hk3n.wxgqlfx.vip:35193
 DROP dead endpoint :: 45.91.8.180:443
 DROP dead endpoint :: 132.243.67.190:443
 DROP dead endpoint :: 0.0.0.0:1
 DROP dead endpoint :: b9dd0.lumariqis.com:443
+DROP dead endpoint :: 217.60.148.73:443
 DROP dead endpoint :: 185.255.115.96:443
-DROP dead endpoint :: hazel.kryonix.space:443
-DROP dead endpoint :: sedge.filnex.baby:443
+DROP dead endpoint :: lingering-fire-1fe9.vpnetwork3567.workers.dev:443
 DROP dead endpoint :: 87.121.105.208:443
 DROP dead endpoint :: cloudehouse24.ru:8443
 DROP dead endpoint :: 84.54.47.216:443
-DROP dead endpoint :: starlink-ft.251313.xyz:443
+DROP dead endpoint :: 77.223.119.77:443
+DROP dead endpoint :: 136.234.44.18:443
+DROP dead endpoint :: 5.181.156.92:8443
+DROP dead endpoint :: 188.124.47.142:443
 DROP dead endpoint :: 82.148.241.246:8443
 DROP dead endpoint :: nl-07.avroraservice.online:8443
 DROP dead endpoint :: 176.108.245.131:9880
+DROP dead endpoint :: 138.199.158.105:443
 DROP dead endpoint :: cloudehouse24.ru:8443
 DROP dead endpoint :: 164.5.224.215:61374
 DROP dead endpoint :: 94.130.191.176:2087
+DROP dead endpoint :: e-forum-prsv-revers-prox.keno.su:443
 DROP dead endpoint :: 129.159.156.109:50160
 DROP dead endpoint :: referred-exposure-perhaps-greetings.trycloudflare.com:443
+DROP dead endpoint :: x.m-90.xyz:443
+DROP dead endpoint :: 103.24.207.50:9443
 DROP dead endpoint :: lesson6.schoolpizorbz.xyz:443
 DROP dead endpoint :: 128.254.186.57:13337
+DROP dead endpoint :: go-obsh-auto-drun.keno.su:443
+DROP dead endpoint :: 5.181.156.92:8443
 DROP dead endpoint :: 178.218.198.55:443
+DROP dead endpoint :: 213.165.39.134:443
 DROP dead endpoint :: 84.38.189.122:443
 DROP dead endpoint :: 78.159.240.93:443
 DROP dead endpoint :: leviko-se8320.shopingggg.ir:8444
@@ -1905,17 +2006,21 @@ DROP dead endpoint :: lesson3.schoolpizorbz.xyz:443
 DROP dead endpoint :: 187.54.12.146:10455
 DROP dead endpoint :: 45.194.66.30:443
 DROP dead endpoint :: cloudehouse24.ru:8443
+DROP dead endpoint :: 196.196.148.177:443
 DROP dead endpoint :: 2.26.27.146:443
 DROP dead endpoint :: vpn-hk-004.fastervpn.world:443
 DROP dead endpoint :: marginalia.gerqix.online:443
 DROP dead endpoint :: 89.167.80.209:443
 DROP dead endpoint :: lesson2.schoolpizorbz.xyz:443
 DROP dead endpoint :: lesson9.schoolpizorbz.xyz:443
+DROP dead endpoint :: 84.32.96.171:443
+DROP dead endpoint :: n3.fernstatic.com:443
 DROP dead endpoint :: 128.254.186.163:13337
 DROP dead endpoint :: 191.44.48.239:443
 DROP dead endpoint :: 18.193.69.87:443
 DROP dead endpoint :: 128.254.186.82:13337
 DROP dead endpoint :: 48.103.144.118:8443
+DROP dead endpoint :: 194.77.69.121:443
 DROP dead endpoint :: 0.0.0.0:1
 DROP dead endpoint :: 43.159.41.66:8443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
@@ -1923,11 +2028,6 @@ DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
-DROP dead endpoint :: 193.32.200.61:9889
-DROP dead endpoint :: 193.32.200.61:9889
-DROP dead endpoint :: 193.32.200.61:9889
-DROP dead endpoint :: 193.32.200.61:9889
-DROP dead endpoint :: 193.32.200.61:9889
 DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
@@ -1944,37 +2044,3 @@ DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
 DROP dead endpoint :: sw-api.telemetryapi.org:443
-DROP dead endpoint :: sw-api.telemetryapi.org:443
-DROP dead endpoint :: sw-api.telemetryapi.org:443
-DROP dead endpoint :: sw-api.telemetryapi.org:443
-DROP dead endpoint :: sw-api.telemetryapi.org:443
-DROP dead endpoint :: 37.235.152.142:9892
-DROP dead endpoint :: 37.235.152.142:9892
-DROP dead endpoint :: 37.235.152.142:9892
-DROP dead endpoint :: 37.235.152.142:9892
-DROP dead endpoint :: 37.235.152.142:9892
-DROP dead endpoint :: 72.56.32.236:9882
-DROP dead endpoint :: 72.56.32.236:9882
-DROP dead endpoint :: 72.56.32.236:9882
-DROP dead endpoint :: 72.56.32.236:9882
-DROP dead endpoint :: 72.56.32.236:9882
-DROP dead endpoint :: 37.235.152.164:9889
-DROP dead endpoint :: 37.235.152.164:9889
-DROP dead endpoint :: 37.235.152.164:9889
-DROP dead endpoint :: 37.235.152.164:9889
-DROP dead endpoint :: 37.235.152.164:9889
-DROP dead endpoint :: 72.56.32.113:9872
-DROP dead endpoint :: 72.56.32.113:9872
-DROP dead endpoint :: 72.56.32.113:9872
-DROP dead endpoint :: 72.56.32.113:9872
-DROP dead endpoint :: 72.56.32.113:9872
-DROP dead endpoint :: 72.56.32.173:9872
-DROP dead endpoint :: 72.56.32.173:9872
-DROP dead endpoint :: 72.56.32.173:9872
-DROP dead endpoint :: 72.56.32.173:9872
-DROP dead endpoint :: 72.56.32.173:9872
-DROP dead endpoint :: 72.56.32.236:9873
-DROP dead endpoint :: 72.56.32.236:9873
-DROP dead endpoint :: 72.56.32.236:9873
-DROP dead endpoint :: 72.56.32.236:9873
-DROP dead endpoint :: 72.56.32.236:9873

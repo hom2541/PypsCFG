@@ -1,60 +1,78 @@
-OK 180ms saas.sin.fan:443
-OK 163ms bg5.univesalsrv.com:443
-OK 8ms 188.114.98.0:443
-OK 7ms 104.17.147.22:443
-OK 7ms 172.64.150.43:443
-OK 8ms 162.159.135.234:443
-OK 433ms md3.univesalsrv.com:443
-OK 341ms qq.utiltools.site:443
-OK 160ms 45.12.63.96:443
-OK 172ms www.speedtest.net:443
-OK 141ms 150.40.126.21:443
-OK 15ms 188.114.97.6:443
-OK 231ms rs1.univesalsrv.com:443
-OK 201ms rs4.univesalsrv.com:443
-OK 161ms rs5.univesalsrv.com:443
-OK 12ms 172.64.153.61:443
-OK 167ms 89.35.14.32:443
-OK 236ms rs3.univesalsrv.com:443
-OK 184ms edge.bookmai.com:443
-OK 10ms 162.159.130.234:443
-OK 217ms studio.10media.top:443
-OK 9ms 188.114.99.0:8880
-OK 145ms 150.40.126.22:443
-OK 145ms 150.40.126.24:443
-OK 769ms reaza.localip.ir:443
-OK 497ms 36a466g.fi1.h1clayd.click:443
-OK 165ms bg4.univesalsrv.com:443
-OK 64ms cl-glb6e059ee.gcdn.co:443
-OK 340ms samgeez.online:8443
-OK 560ms freede.aiage.work:443
-OK 254ms rs2.univesalsrv.com:443
-OK 28ms 151.101.173.81:443
-OK 8ms 188.114.98.0:2053
-OK 221ms 13.140.56.100:14430
-OK 232ms nl2.balancer.vbuste-bot.com:443
-OK 109ms www.epicgames.com:2095
-OK 94ms us2-2.998998.best:443
-OK 229ms 95.174.68.188:14430
-OK 384ms de2.balancer.vbuste-bot.com:443
-OK 561ms cmfree-hkt.leyali.kdns.fr:443
-OK 132ms 185.125.50.181:443
-OK 168ms 89.35.14.34:443
-OK 115ms 140.225.199.234:443
-OK 170ms 72.56.241.230:443
-OK 420ms fl1.balancer.vbuste-bot.com:443
-OK 11ms 172.64.229.129:2052
-OK 425ms de1.balancer.vbuste-bot.com:443
-OK 156ms 89.35.14.31:443
-OK 411ms md2.univesalsrv.com:443
-OK 125ms 64.188.70.56:443
-OK 109ms 130.49.161.70:443
-OK 121ms 95.129.236.239:443
-OK 496ms files-qzgs.login.opendns.stream:443
-OK 175ms 5.42.121.114:8881
-OK 9ms 45.67.215.204:443 cached
-OK 106ms 185.178.208.167:443
-OK 145ms 136.234.10.229:52006
-OK 291ms nl.fatvenv.space:443
-OK 80ms usa.fatvenv.space:443
-OK 319ms dem.fatvenv.space:443
+OK 180ms saas.sin.fan:443 cached
+OK 163ms bg5.univesalsrv.com:443 cached
+OK 8ms 188.114.98.0:443 cached
+OK 7ms 104.17.147.22:443 cached
+OK 7ms 172.64.150.43:443 cached
+OK 8ms 162.159.135.234:443 cached
+OK 433ms md3.univesalsrv.com:443 cached
+OK 341ms qq.utiltools.site:443 cached
+OK 160ms 45.12.63.96:443 cached
+OK 172ms www.speedtest.net:443 cached
+OK 141ms 150.40.126.21:443 cached
+OK 15ms 188.114.97.6:443 cached
+OK 231ms rs1.univesalsrv.com:443 cached
+OK 201ms rs4.univesalsrv.com:443 cached
+OK 161ms rs5.univesalsrv.com:443 cached
+OK 12ms 172.64.153.61:443 cached
+OK 167ms 89.35.14.32:443 cached
+OK 236ms rs3.univesalsrv.com:443 cached
+OK 184ms edge.bookmai.com:443 cached
+OK 10ms 162.159.130.234:443 cached
+OK 217ms studio.10media.top:443 cached
+OK 9ms 188.114.99.0:8880 cached
+OK 145ms 150.40.126.22:443 cached
+OK 145ms 150.40.126.24:443 cached
+OK 769ms reaza.localip.ir:443 cached
+OK 497ms 36a466g.fi1.h1clayd.click:443 cached
+OK 165ms bg4.univesalsrv.com:443 cached
+OK 64ms cl-glb6e059ee.gcdn.co:443 cached
+OK 340ms samgeez.online:8443 cached
+OK 560ms freede.aiage.work:443 cached
+OK 254ms rs2.univesalsrv.com:443 cached
+OK 28ms 151.101.173.81:443 cached
+OK 8ms 188.114.98.0:2053 cached
+OK 221ms 13.140.56.100:14430 cached
+OK 232ms nl2.balancer.vbuste-bot.com:443 cached
+OK 109ms www.epicgames.com:2095 cached
+OK 94ms us2-2.998998.best:443 cached
+OK 229ms 95.174.68.188:14430 cached
+OK 384ms de2.balancer.vbuste-bot.com:443 cached
+OK 561ms cmfree-hkt.leyali.kdns.fr:443 cached
+OK 132ms 185.125.50.181:443 cached
+OK 168ms 89.35.14.34:443 cached
+OK 115ms 140.225.199.234:443 cached
+OK 170ms 72.56.241.230:443 cached
+OK 420ms fl1.balancer.vbuste-bot.com:443 cached
+OK 11ms 172.64.229.129:2052 cached
+OK 425ms de1.balancer.vbuste-bot.com:443 cached
+OK 156ms 89.35.14.31:443 cached
+OK 411ms md2.univesalsrv.com:443 cached
+OK 125ms 64.188.70.56:443 cached
+OK 109ms 130.49.161.70:443 cached
+OK 175ms 37.18.15.127:444
+OK 185ms 213.219.213.211:443
+OK 387ms play.vividesk.org:443
+OK 201ms 46.243.235.172:443
+OK 185ms 46.243.235.205:8443
+OK 496ms files-qzgs.login.opendns.stream:443 cached
+OK 339ms game.vividesk.org:443
+OK 531ms r1.pythonmakemigreat.wiki:8443
+OK 507ms r2.pythonmakemigreat.wiki:8443
+OK 183ms 82.148.14.107:52006
+OK 278ms r9.pythonmakemigreat.wiki:8443
+OK 2ms 45.67.215.178:443
+OK 2ms 45.67.215.204:443
+OK 106ms 185.178.208.167:443 cached
+OK 121ms 95.129.236.239:443 cached
+OK 175ms 87.228.33.73:443
+OK 193ms 168.113.141.128:443
+OK 192ms 195.208.119.66:443
+OK 591ms nl.alpheratzz.org:8443
+OK 185ms 159.194.197.39:8443
+OK 178ms 176.123.162.16:443
+OK 149ms 95.129.234.108:8443 cached
+OK 291ms nl.fatvenv.space:443 cached
+OK 80ms usa.fatvenv.space:443 cached
+OK 319ms dem.fatvenv.space:443 cached
+OK 191ms 185.244.163.140:443
+OK 207ms app-ss-95.deep-aispb-analytics.com:443

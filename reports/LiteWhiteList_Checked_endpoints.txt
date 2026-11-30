@@ -1,6 +1,22 @@
-OK 121ms 95.129.236.239:443
-OK 496ms files-qzgs.login.opendns.stream:443
-OK 175ms 5.42.121.114:8881
-OK 9ms 45.67.215.204:443 cached
-OK 106ms 185.178.208.167:443
-OK 145ms 136.234.10.229:52006
+OK 496ms files-qzgs.login.opendns.stream:443 cached
+OK 339ms game.vividesk.org:443
+OK 531ms r1.pythonmakemigreat.wiki:8443
+OK 507ms r2.pythonmakemigreat.wiki:8443
+OK 183ms 82.148.14.107:52006
+OK 175ms 37.18.15.127:444
+OK 278ms r9.pythonmakemigreat.wiki:8443
+OK 2ms 45.67.215.178:443
+OK 2ms 45.67.215.204:443
+OK 106ms 185.178.208.167:443 cached
+OK 121ms 95.129.236.239:443 cached
+OK 175ms 87.228.33.73:443
+OK 193ms 168.113.141.128:443
+OK 192ms 195.208.119.66:443
+OK 591ms nl.alpheratzz.org:8443
+OK 185ms 159.194.197.39:8443
+OK 185ms 213.219.213.211:443
+OK 387ms play.vividesk.org:443
+OK 178ms 176.123.162.16:443
+OK 149ms 95.129.234.108:8443 cached
+OK 201ms 46.243.235.172:443
+OK 185ms 46.243.235.205:8443
