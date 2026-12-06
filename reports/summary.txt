@@ -1,6 +1,6 @@
-BlackList: 3773
-WhiteList: 676
+BlackList: 3254
+WhiteList: 986
 FavoriteSubBlack: 0
 LiteBlackList: 1224
-LiteWhiteList: 615
-merged_all: 4889
+LiteWhiteList: 609
+merged_all: 4204
