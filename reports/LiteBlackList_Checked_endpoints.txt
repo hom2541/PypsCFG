@@ -121,10 +121,10 @@ OK 220ms 153.51.181.39:8565 cached
 OK 160ms 81.163.22.114:443 cached
 OK 9ms 104.17.0.1:8443 cached
 OK 152ms h6zp.mediastok.shop:2404 cached
-OK 136ms 46.243.234.230:2053
+OK 136ms 46.243.234.230:2053 cached
 OK 137ms wallweb-46a4.acq.lat:443 cached
 OK 136ms 191.217.243.77:8443 cached
-OK 109ms 185.246.223.36:8443
+OK 109ms 185.246.223.36:8443 cached
 OK 162ms pl-rakora1.maxtelemost.com:443 cached
 OK 135ms quoteentry.nemoi-self.co.uk:443 cached
 OK 279ms n2bc.mediastok.shop:2414 cached
@@ -141,13 +141,13 @@ OK 152ms 188.72.112.2:443 cached
 OK 135ms 27.123.225.68:6443 cached
 OK 387ms yorw5x.edge-assets.ru:443 cached
 OK 142ms 176.57.218.230:443 cached
-OK 385ms c86c75t.de8.hopnode.icu:443
+OK 385ms c86c75t.de8.hopnode.icu:443 cached
 OK 367ms 9b7598x.fi15.nodegate.club:443 cached
 OK 242ms api.mediatropa.cc:443 cached
 OK 107ms 45.93.32.107:443 cached
 OK 320ms workshop.rusgarage.store:443 cached
 OK 178ms fra2-pool-rw.hpdata.click:443 cached
-OK 116ms 45.145.56.45:443
+OK 116ms 45.145.56.45:443 cached
 OK 201ms 134.255.211.36:443 cached
 OK 376ms vpl.b.qaz.it.com:8443 cached
 OK 121ms 37.221.76.117:2093 cached
@@ -162,7 +162,7 @@ OK 154ms 176.109.103.238:443 cached
 OK 118ms 45.155.70.45:443 cached
 OK 133ms 95.85.253.173:443 cached
 OK 321ms r4.pythonmakemigreat.wiki:8443 cached
-OK 142ms 195.10.205.225:8503
+OK 142ms 195.10.205.225:8503 cached
 OK 53ms hostelers-vocatives.freevideochats.org:443 cached
 OK 157ms fastdenew.incrediblespeed.online:8443 cached
 OK 119ms 13.141.36.136:443 cached
@@ -171,7 +171,7 @@ OK 516ms cdn.omgcloud.ru:443 cached
 OK 754ms yacdn4.omgcloud.ru:443 cached
 OK 199ms t5hx.mediastok.shop:2401 cached
 OK 138ms 189.74.116.43:443 cached
-OK 140ms 46.149.68.20:2098
+OK 140ms 46.149.68.20:2098 cached
 OK 821ms api.troyinc.tech:443 cached
 OK 132ms 45.15.162.220:443 cached
 OK 163ms 136.148.83.69:443 cached
@@ -259,15 +259,15 @@ OK 158ms 46.254.19.39:443 cached
 OK 181ms fi.ascl.dev:443 cached
 OK 200ms nl.alderfield.apruxdomain.xyz:443 cached
 OK 435ms sync.2ml.bid:443 cached
-OK 156ms 153.51.181.39:8550
+OK 156ms 153.51.181.39:8550 cached
 OK 176ms pl-2.voxicheck.com:443 cached
 OK 14ms 209.50.50.174:443 cached
 OK 125ms 2.27.13.17:7443 cached
 OK 752ms 24c-48cf-8-de-d.vitaminp.ir:443 cached
-OK 145ms 46.149.68.20:8457
+OK 145ms 46.149.68.20:8457 cached
 OK 33ms 45.144.112.55:443 cached
 OK 153ms 109.107.189.58:443 cached
-OK 143ms 89.169.1.183:8443
+OK 143ms 89.169.1.183:8443 cached
 OK 136ms 77.83.247.149:443 cached
 OK 114ms 178.214.109.2:443 cached
 OK 157ms 45.8.228.173:8443 cached
@@ -352,7 +352,7 @@ OK 198ms 31.76.230.161:443 cached
 OK 157ms 46.243.234.248:8443 cached
 OK 155ms 51.250.42.73:8443 cached
 OK 107ms 45.154.205.237:8080 cached
-OK 138ms 46.149.68.20:2101
+OK 138ms 46.149.68.20:2101 cached
 OK 126ms 45.9.117.75:660 cached
 OK 158ms 78.159.246.83:445 cached
 OK 116ms 178.254.168.67:443 cached
@@ -372,7 +372,7 @@ OK 109ms 178.214.113.6:443 cached
 OK 261ms ccc.88-02.kdns.fr:443 cached
 OK 201ms lb4.starsov.pro:443 cached
 OK 167ms 138.16.185.27:443 cached
-OK 107ms 179.254.166.7:443
+OK 107ms 179.254.166.7:443 cached
 OK 419ms 91a660t.pl-p1.hopnode.icu:443 cached
 OK 159ms 95.183.12.150:443 cached
 OK 112ms 31.59.216.196:2084 cached
@@ -411,7 +411,7 @@ OK 121ms 66.234.150.137:443 cached
 OK 81ms retryrender.luxe-self.co.uk:443 cached
 OK 111ms 37.46.199.138:443 cached
 OK 269ms ru-1.krugvpn.me:2053 cached
-OK 453ms 185.230.136.79:49895
+OK 453ms 185.230.136.79:49895 cached
 OK 7ms 104.21.91.53:8443 cached
 OK 223ms ru-1.krugvpn.me:2097 cached
 OK 159ms data6.inboxlv.app:443 cached
@@ -420,7 +420,7 @@ OK 7ms 172.66.203.67:443 cached
 OK 133ms 187.54.2.172:18718 cached
 OK 119ms 82.39.171.12:443 cached
 OK 161ms 45.142.31.72:443 cached
-OK 101ms 196.240.125.227:8443
+OK 101ms 196.240.125.227:8443 cached
 OK 169ms no2.starmy.store:443 cached
 OK 193ms se.alderfield.apruxdomain.xyz:443 cached
 OK 121ms 217.60.57.76:8443 cached
@@ -431,10 +431,10 @@ OK 879ms cdnpl.worldfly.io:443 cached
 OK 245ms free.fugui.lol:54075 cached
 OK 146ms 212.41.28.104:443 cached
 OK 191ms p1real1.greewebservices.ir:1230 cached
-OK 140ms 45.66.15.135:443
+OK 140ms 45.66.15.135:443 cached
 OK 205ms lu3-pool-rw.hpdata.click:443 cached
-OK 160ms r1.pythonmakemigreat.wiki:8443
-OK 404ms 153.51.181.39:8564
+OK 160ms r1.pythonmakemigreat.wiki:8443 cached
+OK 404ms 153.51.181.39:8564 cached
 OK 339ms e2vk.mediastok.shop:2412 cached
 OK 262ms c8886.lumariqis.com:443 cached
 OK 130ms 144.31.85.89:443 cached
@@ -449,7 +449,7 @@ OK 372ms cgrjo2.travelblogday.com:443 cached
 OK 647ms community-13c.paruscamp.com:443 cached
 OK 412ms smart-api01.burevestnik.io:443 cached
 OK 234ms ru.cutemedia.lol:22939 cached
-OK 235ms 66.90.92.141:443
+OK 235ms 66.90.92.141:443 cached
 OK 199ms api.videodolina.cc:443 cached
 OK 312ms my-kajang-01.822997.xyz:50022 cached
 OK 127ms 83.243.86.215:8443 cached
@@ -463,7 +463,7 @@ OK 120ms 66.234.150.147:443 cached
 OK 168ms 136.148.83.71:443 cached
 OK 464ms de.vpnifty.com:443 cached
 OK 135ms 95.85.229.250:2083 cached
-OK 149ms 45.81.33.91:443
+OK 149ms 45.81.33.91:443 cached
 OK 6ms 104.21.7.133:443 cached
 OK 145ms 196.198.111.229:8443 cached
 OK 156ms 46.243.205.219:443 cached
@@ -492,9 +492,9 @@ OK 278ms gr.nodesecure.ru:443 cached
 OK 124ms 9.247.54.228:443 cached
 OK 147ms 209.33.171.73:443 cached
 OK 237ms cc.88-02.kdns.fr:443 cached
-OK 103ms 48.102.148.215:443
+OK 103ms 48.102.148.215:443 cached
 OK 118ms 195.206.235.139:443 cached
-OK 197ms 153.51.181.39:8456
+OK 197ms 153.51.181.39:8456 cached
 OK 131ms 152.234.226.27:12659 cached
 OK 160ms 83.166.255.72:443 cached
 OK 189ms 194.156.118.25:38203 cached
@@ -515,7 +515,7 @@ OK 195ms 5.42.103.28:9473 cached
 OK 169ms de-tube-01.cccpbot.fuck-rkn.xyz:443 cached
 OK 141ms 185.192.247.74:2096 cached
 OK 163ms pl2r-a.hpdata.click:443 cached
-OK 243ms ee.aksay.pro:8443
+OK 243ms ee.aksay.pro:8443 cached
 OK 160ms 212.115.55.88:8443 cached
 OK 113ms 151.243.28.211:443 cached
 OK 121ms 95.85.229.250:443 cached
@@ -526,7 +526,7 @@ OK 36ms 136.148.77.240:443 cached
 OK 221ms 79.174.92.10:443 cached
 OK 167ms 95.182.123.75:8122 cached
 OK 124ms chatgpt.com:8443 cached
-OK 138ms 37.18.15.127:444
+OK 138ms 37.18.15.127:444 cached
 OK 154ms 178.20.208.174:443 cached
 OK 180ms 159.194.229.179:443 cached
 OK 127ms 2.27.24.150:443 cached
@@ -537,14 +537,14 @@ OK 350ms f926f3dc9431ce39.topology.gslb.yccdn.ru:443 cached
 OK 170ms 308ef5f.pelmo.mom:443 cached
 OK 185ms by1.nfnpx.online:443 cached
 OK 106ms 95.129.236.26:443 cached
-OK 119ms 92.242.165.207:7823
+OK 119ms 92.242.165.207:7823 cached
 OK 138ms 62.238.77.72:80 cached
 OK 151ms 201.24.116.192:443 cached
 OK 192ms 204.115.18.125:443 cached
 OK 143ms 153.56.231.249:443 cached
 OK 60ms 3.163.157.14:443 cached
-OK 128ms 179.254.166.3:443
-OK 105ms 185.134.203.106:443
+OK 128ms 179.254.166.3:443 cached
+OK 105ms 185.134.203.106:443 cached
 OK 147ms 212.41.8.138:52006 cached
 OK 7ms 172.66.0.1:443 cached
 OK 114ms 51.158.206.34:23576 cached
@@ -610,7 +610,7 @@ OK 558ms ea3933t.fi1.h1clayd.click:443 cached
 OK 208ms pl1.elusionvpncom.com:443 cached
 OK 104ms 196.240.125.18:8443 cached
 OK 154ms 178.250.242.28:443 cached
-OK 155ms 188.130.139.13:8506
+OK 155ms 188.130.139.13:8506 cached
 OK 158ms 95.163.182.206:443 cached
 OK 398ms p11real3.greewebservices.ir:1040 cached
 OK 200ms 160.5.218.73:5011 cached
@@ -626,7 +626,7 @@ OK 120ms 143.246.200.104:443 cached
 OK 159ms 201.51.11.65:443 cached
 OK 216ms marketfeed.ratethatrestaurant.org:443 cached
 OK 141ms 134.195.199.16:52014 cached
-OK 163ms r2.pythonmakemigreat.wiki:8443
+OK 163ms r2.pythonmakemigreat.wiki:8443 cached
 OK 156ms 185.229.9.42:49072 cached
 OK 107ms api.videobereg.cc:443 cached
 OK 145ms 46.29.251.47:443 cached
@@ -640,12 +640,12 @@ OK 166ms 185.86.147.241:443 cached
 OK 164ms 37.48.253.188:443 cached
 OK 213ms 45.198.80.230:443 cached
 OK 262ms nda51kbd12va.whitenetwork.cloud:8444 cached
-OK 107ms 196.240.125.226:8443
+OK 107ms 196.240.125.226:8443 cached
 OK 145ms 48.102.143.93:6443 cached
 OK 151ms 109.68.212.88:443 cached
 OK 129ms 94.183.167.218:443 cached
 OK 18ms 104.17.77.77:8443 cached
-OK 107ms 148.135.208.211:30453
+OK 107ms 148.135.208.211:30453 cached
 OK 343ms bcloude.worldsly.digital:443 cached
 OK 151ms 153.56.231.73:443 cached
 OK 184ms 196.242.10.64:443 cached
@@ -663,10 +663,10 @@ OK 212ms cccc.88-02.kdns.fr:443 cached
 OK 105ms 141.0.187.220:11443 cached
 OK 156ms 84.23.52.120:34443 cached
 OK 170ms 78.159.240.11:445 cached
-OK 149ms 212.233.90.78:443
+OK 149ms 212.233.90.78:443 cached
 OK 158ms 185.86.147.19:9443 cached
 OK 988ms cdn.mscmedclub.ru:443 cached
-OK 141ms 201.51.12.98:443
+OK 141ms 201.51.12.98:443 cached
 OK 379ms kurtaffe.kid0k.online:443 cached
 OK 151ms 5.129.253.245:443 cached
 OK 151ms 82.202.178.137:443 cached
@@ -691,7 +691,7 @@ OK 10ms 162.159.140.245:8443 cached
 OK 194ms a58n97qm.newdomain.pro:443 cached
 OK 452ms 2d5574g.pl-p1.hopnode.icu:443 cached
 OK 428ms 93.77.191.33:8563 cached
-OK 127ms 90.156.210.113:443
+OK 127ms 90.156.210.113:443 cached
 OK 152ms 95.163.211.146:443 cached
 OK 149ms 104.171.134.135:443 cached
 OK 142ms 45.144.52.248:443 cached
@@ -704,7 +704,7 @@ OK 122ms 66.234.150.139:443 cached
 OK 168ms 46.149.68.20:2099 cached
 OK 118ms 79.137.202.180:443 cached
 OK 140ms 138.124.86.230:48115 cached
-OK 179ms vps3.nemnogogo.com:443
+OK 179ms vps3.nemnogogo.com:443 cached
 OK 120ms 89.125.234.131:443 cached
 OK 152ms 5.23.53.44:443 cached
 OK 12ms 188.114.97.6:8443 cached
@@ -717,7 +717,7 @@ OK 138ms nl2.nfnpx.online:443 cached
 OK 284ms 172808t.se1.nodegate.club:443 cached
 OK 8ms 195.137.226.66:2096 cached
 OK 379ms 126c4cx.de15.hopnode.icu:443 cached
-OK 114ms 144.31.179.230:2053
+OK 114ms 144.31.179.230:2053 cached
 OK 6ms 172.67.152.183:443 cached
 OK 210ms lastvbot.barnikle1.me:1050 cached
 OK 390ms zzz.55-p1.kdns.fr:443 cached

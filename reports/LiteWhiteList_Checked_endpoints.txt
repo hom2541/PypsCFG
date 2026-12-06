@@ -1,58 +1,47 @@
-OK 151ms 201.24.116.192:443 cached
-OK 141ms 201.51.12.98:443
-OK 179ms vps3.nemnogogo.com:443
-OK 138ms 46.149.68.20:2101
-OK 113ms 185.178.208.167:443 cached
-OK 208ms xsru1.ddnsfree.com:443
-OK 163ms r2.pythonmakemigreat.wiki:8443
-OK 321ms r3.pythonmakemigreat.wiki:8443 cached
-OK 152ms r4.pythonmakemigreat.wiki:443
-OK 150ms r8.pythonmakemigreat.wiki:8443
-OK 149ms 212.233.90.78:443
+OK 149ms 212.233.90.78:443 cached
 OK 330ms 93.77.191.33:8562 cached
-OK 137ms 13.143.137.15:31010
-OK 138ms 37.18.15.127:444
+OK 137ms 13.143.137.15:31010 cached
 OK 226ms 93.77.191.33:8566 cached
-OK 306ms d-vrutw-don.vktunnel.com:443 cached
 OK 163ms 176.108.245.73:443 cached
 OK 153ms 136.234.36.211:443 cached
-OK 184ms r9.pythonmakemigreat.wiki:8443 cached
-OK 137ms 13.143.137.15:31001
+OK 144ms 194.55.239.57:666
+OK 147ms 45.91.53.110:33812
+OK 2ms 178.170.177.195:443
+OK 2ms 45.67.215.11:443
+OK 3ms 45.67.215.217:443
+OK 137ms 13.143.137.15:31001 cached
 OK 160ms 212.115.55.88:8443 cached
-OK 159ms r6.pythonmakemigreat.wiki:8443
-OK 162ms 95.81.123.150:8443 cached
-OK 179ms copperplate.gerqix.online:443
-OK 251ms stonecrop.merlano.monster:443
-OK 145ms 46.149.68.20:8457
+OK 4ms 178.170.177.213:443
 OK 231ms 93.77.191.33:8553 cached
 OK 428ms 93.77.191.33:8563 cached
 OK 182ms 93.77.191.33:8551 cached
-OK 136ms 13.143.137.15:31004
-OK 138ms 79.137.174.211:443
-OK 174ms app.streamru29.net:443
 OK 161ms 13.143.137.15:31011 cached
-OK 574ms bmw.sdohnite.org:52006
 OK 152ms 5.23.53.44:443 cached
 OK 323ms baza221.wba-pn.ru:443 cached
-OK 384ms ru-nltw1.wemakecode.ru:443 cached
-OK 178ms 138.16.160.132:443 cached
-OK 235ms 66.90.92.141:443
-OK 248ms 66.90.92.142:443 cached
-OK 239ms 66.90.92.140:443 cached
-OK 169ms dsafdsdfg.whitenw.net:12349
-OK 261ms 89.208.209.80:2113
+OK 536ms leviko-ru7164.shopingggg.ir:443
+OK 126ms 188.225.74.106:12349
+OK 169ms dsafdsdfg.whitenw.net:12349 cached
+OK 104ms 196.240.125.18:8443 cached
+OK 107ms 196.240.125.226:8443 cached
+OK 119ms 196.240.125.20:8443 cached
+OK 101ms 196.240.125.227:8443 cached
+OK 97ms 196.240.125.22:8443
+OK 101ms 196.240.125.230:8443
+OK 257ms nl.alpheratzz.org:8443 cached
 OK 327ms 93.77.191.33:8559 cached
 OK 324ms 93.77.191.33:8560 cached
-OK 254ms 84.23.52.53:2103
+OK 158ms 136.234.36.210:443 cached
 OK 156ms 176.108.243.168:443 cached
-OK 165ms 136.234.9.9:443
-OK 137ms 84.38.186.26:443
-OK 142ms 195.10.205.225:8503
+OK 264ms web.belka.tv:443 cached
+OK 165ms 136.234.9.9:443 cached
+OK 148ms 95.129.234.108:8443 cached
+OK 148ms 45.139.184.183:8443
+OK 113ms 185.178.208.167:443 cached
 OK 196ms 188.225.35.207:443 cached
-OK 153ms 147.45.175.81:443 cached
-OK 136ms 95.143.188.225:443
-OK 148ms 185.86.145.134:2222 cached
-OK 144ms 159.194.246.98:2083
-OK 151ms 159.194.246.98:2095
-OK 155ms 159.194.246.98:2053
-OK 147ms 159.194.246.98:2097
+OK 235ms 66.90.92.141:443 cached
+OK 239ms 66.90.92.140:443 cached
+OK 139ms 81.163.21.45:443
+OK 136ms 46.148.230.69:443
+OK 136ms 95.143.188.225:443 cached
+OK 144ms 159.194.246.98:2083 cached
+OK 155ms 159.194.246.98:2053 cached
