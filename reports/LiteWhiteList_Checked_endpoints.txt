@@ -1,70 +1,25 @@
-OK 162ms 95.163.211.237:8080 cached
-OK 173ms 95.163.211.237:80 cached
-OK 157ms 201.51.12.98:443 cached
-OK 260ms vps3.nemnogogo.com:443 cached
-OK 122ms 37.235.217.201:443
-OK 149ms nl-ams-ovh-01.kolhoz.fuck-rkn.xyz:443
-OK 210ms 83.171.241.163:25497
-OK 222ms a58n97qm.newdomain.pro:443 cached
-OK 157ms 147.45.175.81:443 cached
-OK 198ms r7.pythonmakemigreat.wiki:8443
-OK 177ms 89.208.211.44:443 cached
-OK 156ms 13.143.137.15:31010 cached
-OK 159ms 109.120.188.1:443 cached
-OK 145ms 136.234.36.211:443 cached
-OK 173ms 85.198.86.112:8451 cached
-OK 176ms 85.198.86.112:8452 cached
-OK 371ms 1d26beg.fi20.nodegate.club:443
-OK 402ms cd1416t.fi20.nodegate.club:443
-OK 144ms 185.185.69.99:25570
-OK 150ms 201.24.125.191:25570
-OK 211ms 45.151.182.221:33812
-OK 292ms api.videodolina.cc:443 cached
-OK 152ms 13.143.137.15:31001 cached
-OK 213ms api.setevoypriliv.cc:443
-OK 192ms 147.45.212.189:9455
-OK 154ms 37.252.23.227:25566 cached
-OK 152ms 72.56.243.30:25566
-OK 148ms 92.63.96.35:32914
-OK 152ms 46.149.68.20:8457 cached
-OK 238ms 66.90.93.75:443
-OK 180ms brookhaven.moltex.click:443
-OK 430ms 45.151.182.221:35813
-OK 197ms 201.34.159.9:31005
-OK 153ms 201.24.123.36:8443
-OK 543ms bdc5a0t.lt4.h1clayd.click:443
-OK 157ms 13.143.137.15:31503
-OK 158ms 13.143.137.15:31004 cached
-OK 172ms 13.143.137.15:31011 cached
-OK 193ms 136.234.20.131:443 cached
-OK 141ms 5.23.53.44:443 cached
-OK 299ms baza221.wba-pn.ru:443 cached
-OK 392ms ru-nltw1.wemakecode.ru:443 cached
-OK 172ms 138.16.185.27:443 cached
-OK 160ms 138.16.160.132:443
-OK 156ms 155.212.190.83:443
-OK 152ms 66.90.91.140:443
-OK 248ms 66.90.92.138:443
-OK 361ms 45.151.182.221:38812
-OK 157ms 136.234.36.210:443
-OK 178ms web.belka.tv:443
-OK 186ms 31.129.97.113:2053
-OK 239ms 45.91.54.166:32813 cached
-OK 163ms 168.113.187.116:443
-OK 147ms 95.129.234.108:8443 cached
-OK 153ms 195.10.205.225:8503 cached
-OK 571ms sw-api.telemetryapi.org:443 cached
-OK 151ms 72.56.234.206:443 cached
-OK 484ms yellow-2hmq5ehr3ievlnabv8l2.concept7.ru:41443
-OK 116ms 185.178.208.167:443 cached
-OK 266ms 45.91.54.166:39812
-OK 226ms 45.91.54.166:33812 cached
-OK 201ms 188.225.35.207:443 cached
-OK 158ms 2.26.8.210:443 cached
-OK 160ms 80.66.84.141:443
-OK 185ms 159.194.246.98:2083 cached
-OK 172ms 159.194.246.98:443
-OK 178ms 159.194.246.98:8443
-OK 175ms 159.194.246.98:2095 cached
-OK 185ms 159.194.246.98:2053 cached
-OK 170ms 159.194.246.98:2097 cached
+OK 573ms kx7.pythonmakemigreat.wiki:8443
+OK 155ms node-200-09.whitenetwork.cloud:7448
+OK 136ms 95.129.234.108:8443
+OK 144ms 176.108.243.164:80
+OK 147ms 160.5.219.150:8443
+OK 168ms 186.246.10.174:25566
+OK 133ms 195.208.113.253:2087
+OK 315ms bdc5a0t.lt1.h1clayd.click:443
+OK 142ms 200.169.185.28:443
+OK 392ms main.skelmoridianservice.com:443
+OK 142ms 79.137.174.211:443
+OK 166ms app.streamru29.net:443
+OK 135ms 5.42.113.201:443
+OK 198ms sub-edge-18-1g.whitenw.net:10458
+OK 575ms ru-nltw1.wemakecode.ru:443
+OK 139ms 109.248.59.57:9444
+OK 178ms web.belka.tv:443 cached
+OK 209ms 213.171.26.214:80
+OK 150ms 213.219.212.164:80
+OK 150ms 45.139.184.183:8443
+OK 143ms 45.139.184.183:2053
+OK 144ms 201.24.51.186:443
+OK 144ms 201.34.134.10:443
+OK 146ms 217.199.254.76:443
+OK 146ms 46.173.17.131:443
