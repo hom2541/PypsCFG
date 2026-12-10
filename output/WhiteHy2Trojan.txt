@@ -1,7 +1,3 @@
-hysteria2://e527f6ef-0856-0001-9243-013f15fcd5eb@81.177.219.13:443?sni=hqiffuhdkmjoppcgef.fcloudservices.site&fp=firefox&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20%F0%9F%87%A8%F0%9F%87%BF%20%5B%2ACIDR%5D
-hysteria2://p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR@130.49.161.70:443/?obfs=salamander&obfs-password=rG07s3COMIEvdnQipRyWzx_H_2xygNC3&sni=hy2.aspidnet.xyz#t.me%2Ffreekesha21
-hysteria2://4163c5b9-524d-4272-848b-8c73e7a351e4@tw111.gosru.com:443?sni=tw111.gosru.com&fp=chrome#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-hysteria2://f23cd2e0-7910-0001-9a9e-d9772535a4d4@81.177.219.13:443?sni=hqiffuhdkmjoppcgef.fcloudservices.site&fp=firefox&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A7%F0%9F%87%AA%20%F0%9F%87%A8%F0%9F%87%BF%20%5B%2ACIDR%5D
-hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=nas.aizhzo.com#t.me%2Ffreekesha21
-hysteria2://4163c5b9-524d-4272-848b-8c73e7a351e4@tw111.gosru.com:443?alpn=h3&fp=chrome&sni=tw111.gosru.com#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hy2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=nas.aizhzo.com#t.me%2Ffreekesha21
+hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=nas.aizhzo.com#t.me%2Ffreekesha21
+hysteria2://p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR@130.49.161.70:443/?obfs=salamander&obfs-password=rG07s3COMIEvdnQipRyWzx_H_2xygNC3&sni=hy2.aspidnet.xyz#t.me%2Ffreekesha21
