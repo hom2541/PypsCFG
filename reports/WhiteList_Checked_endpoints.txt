@@ -1,75 +1,89 @@
-OK 370ms saas.sin.fan:443
-OK 166ms bg5.univesalsrv.com:443
-OK 6ms 188.114.98.0:443
-OK 191ms bg2.univesalsrv.com:443
-OK 6ms 104.17.147.22:443
-OK 278ms yoy-api.bachidze.com:443
-OK 6ms 172.64.150.43:443
-OK 6ms 162.159.135.234:443
-OK 432ms md3.univesalsrv.com:443
-OK 209ms qq.utiltools.site:443
-OK 86ms 45.12.63.96:443
-OK 149ms www.speedtest.net:443
-OK 125ms 150.40.126.21:443
-OK 277ms randomquaint.net:2053
-OK 6ms 188.114.97.6:443
-OK 244ms rs1.univesalsrv.com:443
-OK 346ms rs4.univesalsrv.com:443
-OK 251ms rs5.univesalsrv.com:443
-OK 6ms 172.64.153.61:443
-OK 137ms 89.35.14.32:443
-OK 292ms rs3.univesalsrv.com:443
-OK 120ms edge.bookmai.com:443
-OK 7ms 162.159.130.234:443
-OK 212ms studio.10media.top:443
-OK 123ms 78.159.246.179:2053
-OK 7ms 188.114.99.0:8880
-OK 122ms 150.40.126.22:443
-OK 120ms 150.40.126.24:443
-OK 728ms reaza.localip.ir:443
-OK 389ms 36a466g.fi1.h1clayd.click:443
-OK 197ms bg4.univesalsrv.com:443
-OK 169ms bg3.univesalsrv.com:443
-OK 16ms cl-glb6e059ee.gcdn.co:443
-OK 553ms samgeez.online:8443
-OK 263ms rs2.univesalsrv.com:443
-OK 6ms 151.101.173.81:443
-OK 6ms 188.114.98.0:2053
-OK 251ms 13.140.56.100:14430
-OK 214ms nl2.balancer.vbuste-bot.com:443
-OK 178ms www.epicgames.com:2095
-OK 409ms us2-2.998998.best:443
-OK 90ms 193.233.82.201:443
-OK 171ms 95.174.68.188:14430
-OK 149ms de2.balancer.vbuste-bot.com:443
-OK 341ms cmfree-hkt.leyali.kdns.fr:443
-OK 95ms 185.125.50.181:443
-OK 132ms 89.35.14.34:443
-OK 130ms 72.56.241.230:443
-OK 339ms fl1.balancer.vbuste-bot.com:443
-OK 6ms 172.64.229.129:2052
-OK 165ms de1.balancer.vbuste-bot.com:443
-OK 137ms 89.35.14.31:443
-OK 451ms md2.univesalsrv.com:443
-OK 89ms 64.188.70.56:443
-OK 136ms 185.86.145.216:10458
-OK 134ms 87.239.104.176:13443
-OK 137ms 212.233.122.241:443
-OK 6ms 45.67.215.217:443
-OK 7ms 178.170.177.213:443
-OK 139ms 185.12.127.129:1443
-OK 421ms kz2.menzyla.ru:1443
-OK 132ms 62.109.22.224:9447
-OK 147ms b.webcraft-lab.org:9447
-OK 129ms 95.174.95.10:443
-OK 519ms se.menzyla.ru:443
-OK 119ms 94.228.120.27:443
-OK 86ms 196.240.125.29:8443
-OK 88ms 95.129.236.149:443
-OK 120ms 5.178.87.63:8583
-OK 142ms 62.217.183.91:443
-OK 294ms bru2.piggy-videos.art:443
-OK 126ms 81.177.219.13:443
-OK 160ms nl.fatvenv.space:443
-OK 139ms usa.fatvenv.space:443
-OK 132ms dem.fatvenv.space:443
+OK 131ms 78.159.240.11:445 cached
+OK 130ms 78.159.246.83:445 cached
+OK 151ms 78.159.245.208:443
+OK 146ms 178.176.128.203:443
+OK 159ms 109.120.182.132:443
+OK 152ms 45.15.186.234:8443
+OK 188ms 45.15.179.54:443 cached
+OK 129ms 109.120.179.99:443
+OK 175ms 45.15.186.177:23545
+OK 117ms 185.130.107.43:443
+OK 127ms 89.208.113.16:443
+OK 122ms 109.120.137.192:443
+OK 119ms 45.129.242.56:443
+OK 153ms 78.159.250.83:443
+OK 154ms 95.163.211.237:8080
+OK 158ms 95.163.211.237:80
+OK 370ms saas.sin.fan:443 cached
+OK 166ms bg5.univesalsrv.com:443 cached
+OK 6ms 188.114.98.0:443 cached
+OK 191ms bg2.univesalsrv.com:443 cached
+OK 6ms 104.17.147.22:443 cached
+OK 278ms yoy-api.bachidze.com:443 cached
+OK 6ms 172.64.150.43:443 cached
+OK 6ms 162.159.135.234:443 cached
+OK 432ms md3.univesalsrv.com:443 cached
+OK 209ms qq.utiltools.site:443 cached
+OK 86ms 45.12.63.96:443 cached
+OK 149ms www.speedtest.net:443 cached
+OK 125ms 150.40.126.21:443 cached
+OK 277ms randomquaint.net:2053 cached
+OK 6ms 188.114.97.6:443 cached
+OK 244ms rs1.univesalsrv.com:443 cached
+OK 346ms rs4.univesalsrv.com:443 cached
+OK 251ms rs5.univesalsrv.com:443 cached
+OK 6ms 172.64.153.61:443 cached
+OK 137ms 89.35.14.32:443 cached
+OK 292ms rs3.univesalsrv.com:443 cached
+OK 120ms edge.bookmai.com:443 cached
+OK 7ms 162.159.130.234:443 cached
+OK 212ms studio.10media.top:443 cached
+OK 123ms 78.159.246.179:2053 cached
+OK 7ms 188.114.99.0:8880 cached
+OK 122ms 150.40.126.22:443 cached
+OK 120ms 150.40.126.24:443 cached
+OK 728ms reaza.localip.ir:443 cached
+OK 389ms 36a466g.fi1.h1clayd.click:443 cached
+OK 197ms bg4.univesalsrv.com:443 cached
+OK 169ms bg3.univesalsrv.com:443 cached
+OK 16ms cl-glb6e059ee.gcdn.co:443 cached
+OK 553ms samgeez.online:8443 cached
+OK 263ms rs2.univesalsrv.com:443 cached
+OK 6ms 151.101.173.81:443 cached
+OK 6ms 188.114.98.0:2053 cached
+OK 251ms 13.140.56.100:14430 cached
+OK 214ms nl2.balancer.vbuste-bot.com:443 cached
+OK 178ms www.epicgames.com:2095 cached
+OK 409ms us2-2.998998.best:443 cached
+OK 90ms 193.233.82.201:443 cached
+OK 171ms 95.174.68.188:14430 cached
+OK 149ms de2.balancer.vbuste-bot.com:443 cached
+OK 341ms cmfree-hkt.leyali.kdns.fr:443 cached
+OK 95ms 185.125.50.181:443 cached
+OK 132ms 89.35.14.34:443 cached
+OK 130ms 72.56.241.230:443 cached
+OK 339ms fl1.balancer.vbuste-bot.com:443 cached
+OK 6ms 172.64.229.129:2052 cached
+OK 165ms de1.balancer.vbuste-bot.com:443 cached
+OK 137ms 89.35.14.31:443 cached
+OK 451ms md2.univesalsrv.com:443 cached
+OK 89ms 64.188.70.56:443 cached
+OK 400ms ru.srv.fx-srv.org:8443
+OK 141ms 37.9.4.138:443
+OK 114ms 185.178.208.167:443
+OK 628ms trx.tools:443
+OK 150ms 95.129.234.108:8443
+OK 155ms 157.22.191.204:443
+OK 158ms 200.169.185.28:443
+OK 364ms main.skelmoridianservice.com:443
+OK 11ms 178.170.177.238:443
+OK 10ms 178.170.177.61:443
+OK 160ms 168.113.142.151:443
+OK 88ms 95.129.236.149:443 cached
+OK 159ms 45.139.184.183:8443
+OK 165ms 45.95.203.214:8443
+OK 160ms 45.139.184.183:2053
+OK 160ms nl.fatvenv.space:443 cached
+OK 139ms usa.fatvenv.space:443 cached
+OK 132ms dem.fatvenv.space:443 cached
+OK 12ms 185.148.105.52:8443
