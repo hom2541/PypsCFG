@@ -1,18 +1,10 @@
-OK 244ms 217.199.252.36:8443
-OK 227ms 82.148.26.119:443
-OK 143ms 185.178.208.167:443
-OK 158ms 91.215.43.114:443
-OK 380ms vk1.sparxiecn.com:7447
-OK 228ms 89.208.196.130:7447
-OK 184ms 178.249.68.52:8444
-OK 228ms 135.106.183.108:443
-OK 187ms 178.249.68.52:443
-OK 139ms 95.129.236.149:443
-OK 326ms harbor39.gazette.help:443
-OK 457ms cedar74.washing.help:443
-OK 348ms 45.133.149.212:25323
-OK 720ms cdn-usa.peregrine-sub.net:25323
-OK 338ms folio198.illustrates.help:443
-OK 452ms ledger79.illustrates.help:443
-OK 331ms notes128.gazette.help:443
-OK 246ms node2.transvideoshub.com:443
+OK 218ms 91.243.82.215:443
+OK 524ms pl1.zipmarine.pro:443
+OK 228ms 89.208.196.130:7447 cached
+OK 380ms vk1.sparxiecn.com:7447 cached
+OK 16ms 178.170.177.238:443
+OK 16ms 178.170.177.61:443
+OK 474ms 3.fan-video.study:443
+OK 148ms 87.228.32.188:443
+OK 168ms 84.23.52.120:443
+OK 281ms ee.chick-chirik.com:443
