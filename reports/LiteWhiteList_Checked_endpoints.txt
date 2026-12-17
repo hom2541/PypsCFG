@@ -1,61 +1,59 @@
-OK 140ms 95.163.211.237:8080
-OK 140ms 95.163.211.237:80
+OK 140ms 95.163.211.237:8080 cached
+OK 140ms 95.163.211.237:80 cached
 OK 193ms 95.163.181.40:443 cached
 OK 183ms 95.163.232.8:555 cached
-OK 137ms 37.139.40.128:443
-OK 189ms 45.15.179.54:443
+OK 137ms 37.139.40.128:443 cached
+OK 189ms 45.15.179.54:443 cached
 OK 198ms 45.129.2.201:443 cached
-OK 98ms 109.120.179.99:443
-OK 151ms 45.15.186.177:23545
-OK 129ms 78.159.240.11:445
-OK 131ms 78.159.246.83:445
-OK 100ms 89.208.113.16:443
-OK 130ms 45.15.165.61:443
-OK 127ms 104.171.135.229:443
-OK 126ms 147.45.175.81:443
-OK 398ms xsru2.freeddns.org:443 cached
-OK 363ms xssite.webredirect.org:443 cached
-OK 166ms r7.pythonmakemigreat.wiki:8443
-OK 152ms r8.pythonmakemigreat.wiki:443
-OK 146ms r8.pythonmakemigreat.wiki:8443
-OK 123ms 5.182.4.113:2117
-OK 378ms cz-next.mediastvor.cc:443
-OK 387ms notes128.gazette.help:443 cached
-OK 91ms 189.74.106.54:443
-OK 132ms 5.129.253.99:443
-OK 131ms 72.56.238.135:443
-OK 185ms inlay.merlano.monster:443
-OK 292ms lagoon.gerqix.online:443 cached
-OK 280ms mosaic.merlano.monster:443 cached
-OK 181ms sienna.merlano.monster:443
-OK 203ms spindle.filnex.baby:443
-OK 353ms sundial.filnex.baby:443 cached
-OK 352ms vellum.filnex.baby:443 cached
-OK 136ms 45.8.146.172:443
-OK 132ms 161.104.106.131:443
-OK 190ms brookhaven.moltex.click:443
-OK 281ms russia-tcp.h1.vpnprime.ru:443
-OK 178ms 194.55.245.93:443
-OK 520ms lve.chick-chirik.com:443
-OK 219ms 83.171.241.164:443
-OK 201ms app-sh-8.worlds-aii-agents.com:443 cached
-OK 133ms 157.22.192.234:443
-OK 125ms 45.131.41.209:443
+OK 98ms 109.120.179.99:443 cached
+OK 151ms 45.15.186.177:23545 cached
+OK 129ms 78.159.240.11:445 cached
+OK 131ms 78.159.246.83:445 cached
+OK 100ms 89.208.113.16:443 cached
+OK 130ms 45.15.165.61:443 cached
+OK 127ms 104.171.135.229:443 cached
+OK 152ms r8.pythonmakemigreat.wiki:443 cached
+OK 147ms 188.225.45.104:443
+OK 406ms slimelk.com:443
+OK 123ms 5.182.4.113:2117 cached
+OK 365ms sub-edge-12-1g.xrent.cloud:11451
+OK 411ms kx7.pythonmakemigreat.wiki:8443 cached
+OK 150ms 188.225.27.89:443
+OK 158ms 95.181.154.240:443
+OK 289ms hub.vmagnum.win:443
+OK 138ms 31.177.111.127:443 cached
+OK 136ms 45.8.146.172:443 cached
+OK 281ms russia-tcp.h1.vpnprime.ru:443 cached
+OK 343ms assets.haizlab.ru:1338
+OK 443ms ru-parted.eurocast.work:443
+OK 178ms 194.55.245.93:443 cached
+OK 520ms lve.chick-chirik.com:443 cached
+OK 133ms 157.22.192.234:443 cached
+OK 177ms dagbuilder.org:443
+OK 156ms 89.208.84.48:443
+OK 210ms 136.234.9.12:39131
+OK 125ms 45.131.41.209:443 cached
+OK 464ms svenska.langio.online:2087
+OK 164ms 45.66.15.135:7443
+OK 154ms 5.159.100.72:443
+OK 181ms 103.24.207.19:443
 OK 182ms 109.196.102.70:443 cached
-OK 400ms ru-nltw1.wemakecode.ru:443
-OK 224ms 66.90.96.18:443
+OK 400ms ru-nltw1.wemakecode.ru:443 cached
+OK 384ms sadydoma.top:443
+OK 148ms 138.16.185.27:443 cached
+OK 139ms 138.16.160.132:443 cached
+OK 131ms 91.132.190.191:443 cached
+OK 224ms 66.90.96.18:443 cached
 OK 281ms 66.90.96.19:443 cached
-OK 148ms 138.16.185.27:443
-OK 139ms 138.16.160.132:443
-OK 131ms 91.132.190.191:443
-OK 147ms 185.86.147.204:14443
-OK 262ms h1.werfad.online:443
-OK 132ms 157.22.192.233:443
-OK 136ms 80.85.155.172:41449
-OK 134ms 195.10.205.225:8503
-OK 272ms cedar74.tidecanvas.top:443 cached
-OK 187ms 146.185.242.74:443 cached
+OK 147ms 185.86.147.204:14443 cached
+OK 350ms edge.fast1984.io:41612
+OK 132ms 157.22.192.233:443 cached
+OK 256ms 136.234.9.8:31966
+OK 156ms 89.108.88.195:443
+OK 136ms 80.85.155.172:41449 cached
+OK 367ms s3-m3b.stream.mediavitrina.com:443
+OK 88ms 185.178.208.167:443 cached
+OK 123ms 188.68.220.238:443 cached
+OK 336ms entry17.hagrid-connected.com:443 cached
 OK 317ms trx.tools:443 cached
-OK 123ms 188.68.220.238:443
-OK 88ms 185.178.208.167:443
-OK 783ms base2.enclave-cloud.com:8001
+OK 148ms 185.86.145.143:443
