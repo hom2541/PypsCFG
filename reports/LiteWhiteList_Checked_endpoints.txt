@@ -1,53 +1,17 @@
-OK 140ms 95.163.211.237:8080 cached
-OK 140ms 95.163.211.237:80 cached
-OK 137ms 37.139.40.128:443 cached
-OK 129ms 78.159.240.11:445 cached
-OK 131ms 78.159.246.83:445 cached
-OK 170ms 95.163.232.177:2096
-OK 189ms 45.15.179.54:443 cached
-OK 98ms 109.120.179.99:443 cached
-OK 151ms 45.15.186.177:23545 cached
-OK 156ms 176.108.245.71:443
-OK 100ms 89.208.113.16:443 cached
-OK 130ms 45.15.165.61:443 cached
-OK 127ms 104.171.135.229:443 cached
-OK 289ms xsru2.freeddns.org:443
-OK 152ms r8.pythonmakemigreat.wiki:443 cached
-OK 146ms r8.pythonmakemigreat.wiki:8443 cached
-OK 143ms 46.243.232.100:2096
+OK 156ms 95.163.211.237:8080
+OK 163ms 95.163.211.237:80
+OK 154ms 78.159.240.11:445
+OK 161ms 178.176.128.203:443 cached
+OK 223ms 45.15.179.54:443
+OK 134ms 109.120.179.99:443
+OK 172ms 45.15.186.177:23545
+OK 147ms 78.159.246.83:445
+OK 156ms 176.108.245.71:443 cached
+OK 130ms 89.208.113.16:443
+OK 139ms 45.15.165.61:443
+OK 187ms entry17.hagrid-connected.com:443
 OK 406ms slimelk.com:443 cached
-OK 137ms 189.74.118.8:443
-OK 150ms 188.225.27.89:443 cached
-OK 125ms 189.74.106.57:443
-OK 136ms 45.8.146.172:443 cached
-OK 281ms russia-tcp.h1.vpnprime.ru:443 cached
-OK 178ms 194.55.245.93:443 cached
-OK 520ms lve.chick-chirik.com:443 cached
-OK 219ms 83.171.241.164:443 cached
-OK 133ms 157.22.192.234:443 cached
-OK 146ms 189.74.116.69:443
-OK 125ms 45.131.41.209:443 cached
-OK 164ms 45.66.15.135:7443 cached
-OK 154ms 5.159.100.72:443 cached
-OK 118ms 189.74.114.88:443
-OK 400ms ru-nltw1.wemakecode.ru:443 cached
-OK 120ms 189.74.114.111:443
-OK 384ms sadydoma.top:443 cached
-OK 148ms 138.16.185.27:443 cached
-OK 139ms 138.16.160.132:443 cached
-OK 131ms 91.132.190.191:443 cached
-OK 224ms 66.90.96.18:443 cached
-OK 206ms 139.100.213.138:14443
-OK 132ms 157.22.192.233:443 cached
-OK 38ms 45.128.131.13:443
-OK 164ms 212.109.218.189:443
-OK 136ms 80.85.155.172:41449 cached
-OK 152ms 31.184.215.10:443
-OK 364ms rrr.tuchkaspace.top:443
-OK 158ms 80.66.79.170:14443
-OK 438ms ru.nepulsed.org:14443
-OK 123ms 188.68.220.238:443 cached
-OK 88ms 185.178.208.167:443 cached
-OK 436ms trx.tools:443
-OK 147ms 188.225.45.104:443 cached
-OK 783ms base2.enclave-cloud.com:8001 cached
+OK 171ms 185.86.145.118:443 cached
+OK 342ms service.13sub.top:2053
+OK 227ms rusnano-edge.top:443
+OK 446ms columbpal.ru:443
