@@ -169,7 +169,7 @@ OK 175ms 196.196.148.187:443 cached
 OK 17ms 172.64.150.13:2083 cached
 OK 124ms 45.145.56.45:443 cached
 OK 464ms da1c91t.es2.hopnode.icu:443 cached
-OK 160ms 103.200.28.8:25812 cached
+OK 155ms 103.200.28.8:25812
 OK 409ms a5f590g.nl9.hopnode.icu:443 cached
 OK 119ms 147.45.61.144:443 cached
 OK 94ms r7.w-9.de5.net:443 cached
@@ -271,7 +271,7 @@ OK 149ms 38.180.35.145:443 cached
 OK 126ms 84.75.64.213:443 cached
 OK 118ms 13.141.36.136:443 cached
 OK 48ms dry-snowflake-b29f.vpnetwork3567.workers.dev:443 cached
-OK 310ms passgertuntls04.passershopir9803.top:443 cached
+OK 33ms passgertuntls04.passershopir9803.top:443
 OK 228ms still-goose.otter826.click:443 cached
 OK 146ms loving-elf.otter826.click:443 cached
 OK 138ms f8.w-2.de5.net:443 cached
@@ -343,7 +343,7 @@ OK 39ms 66.163.122.26:443 cached
 OK 180ms 103.252.116.138:443 cached
 OK 136ms f9.w-2.de5.net:443 cached
 OK 128ms 66.163.118.203:443 cached
-OK 177ms app-sh-7.worlds-aii-agents.com:443 cached
+OK 253ms app-sh-7.worlds-aii-agents.com:443
 OK 144ms 188.68.220.238:443 cached
 OK 165ms 164.5.225.125:443 cached
 OK 36ms 216.152.155.176:443 cached
