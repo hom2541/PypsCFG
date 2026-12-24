@@ -1,104 +1,104 @@
-OK 141ms 95.163.211.237:8080 cached
-OK 150ms 95.163.211.237:80 cached
-OK 130ms 176.32.39.29:443 cached
-OK 195ms 45.15.179.54:443 cached
-OK 153ms 45.129.8.204:443 cached
-OK 110ms 89.208.113.16:443 cached
-OK 59ms 45.129.133.8:1270
-OK 490ms saas.sin.fan:443 cached
-OK 147ms bg5.univesalsrv.com:443 cached
-OK 3ms 188.114.98.0:443 cached
-OK 187ms bg2.univesalsrv.com:443 cached
-OK 2ms 104.17.147.22:443 cached
-OK 2ms 172.64.150.43:443 cached
-OK 4ms 162.159.135.234:443 cached
-OK 424ms md3.univesalsrv.com:443 cached
-OK 261ms qq.utiltools.site:443 cached
-OK 95ms 45.12.63.96:443 cached
-OK 68ms www.speedtest.net:443 cached
-OK 121ms 150.40.126.21:443 cached
-OK 6ms 188.114.97.6:443 cached
-OK 163ms rs1.univesalsrv.com:443 cached
-OK 162ms rs4.univesalsrv.com:443 cached
-OK 143ms rs5.univesalsrv.com:443 cached
-OK 2ms 172.64.153.61:443 cached
-OK 149ms 89.35.14.32:443 cached
-OK 146ms rs3.univesalsrv.com:443 cached
-OK 145ms edge.bookmai.com:443 cached
-OK 2ms 162.159.130.234:443 cached
-OK 198ms studio.10media.top:443 cached
-OK 1ms 188.114.99.0:8880 cached
-OK 126ms 150.40.126.22:443 cached
-OK 132ms 150.40.126.24:443 cached
-OK 482ms reaza.localip.ir:443 cached
-OK 398ms 36a466g.fi1.h1clayd.click:443 cached
-OK 154ms bg4.univesalsrv.com:443 cached
-OK 171ms bg3.univesalsrv.com:443 cached
-OK 87ms cl-glb6e059ee.gcdn.co:443 cached
-OK 714ms samgeez.online:8443 cached
-OK 157ms rs2.univesalsrv.com:443 cached
-OK 4ms 151.101.173.81:443 cached
-OK 2ms 188.114.98.0:2053 cached
-OK 237ms nl2.balancer.vbuste-bot.com:443 cached
-OK 184ms www.epicgames.com:2095 cached
-OK 291ms us2-2.998998.best:443 cached
-OK 105ms 193.233.82.201:443 cached
-OK 190ms 95.174.68.188:14430 cached
-OK 127ms de2.balancer.vbuste-bot.com:443 cached
-OK 678ms cmfree-hkt.leyali.kdns.fr:443 cached
-OK 107ms 185.125.50.181:443 cached
-OK 146ms 89.35.14.34:443 cached
-OK 143ms 72.56.241.230:443 cached
-OK 228ms fl1.balancer.vbuste-bot.com:443 cached
-OK 2ms 172.64.229.129:2052 cached
-OK 143ms de1.balancer.vbuste-bot.com:443 cached
-OK 151ms 89.35.14.31:443 cached
-OK 451ms md2.univesalsrv.com:443 cached
-OK 109ms 64.188.70.56:443 cached
-OK 152ms 158.160.231.108:8443 cached
-OK 2ms 104.26.12.31:80 cached
-OK 167ms srv80.towersflowerss.com:443 cached
-OK 2ms 104.18.3.108:8443 cached
-OK 2ms 104.31.16.158:443 cached
-OK 2ms 172.67.204.84:443 cached
-OK 2ms 188.114.96.3:443 cached
-OK 2ms 104.21.61.58:443 cached
-OK 3ms 185.148.107.253:8880 cached
-OK 136ms test.firm-tower.test-cdn-kkk.com:443 cached
-OK 4ms 45.130.125.253:8880 cached
-OK 145ms 84.201.131.34:443 cached
-OK 162ms 103.213.249.46:443 cached
-OK 121ms test.vast-mesa.test-cdn-kkk.com:443 cached
-OK 2ms 104.18.2.108:8443 cached
-OK 108ms 193.24.235.214:443 cached
-OK 5ms 104.18.2.26:2083 cached
-OK 2ms 104.21.25.157:443 cached
-OK 4ms 198.177.56.253:8880 cached
-OK 3ms 141.101.123.253:8880 cached
-OK 3ms 92.53.191.253:8880 cached
-OK 2ms 104.18.3.150:443 cached
-OK 179ms 185.177.219.186:443 cached
-OK 2ms 104.18.3.26:2083 cached
-OK 336ms nlp.musicperec.ru:443 cached
-OK 85ms cdn.prostovpn.website:2087 cached
-OK 121ms test.grey-lance.test-cdn-kkk.com:443 cached
-OK 216ms 38.147.187.14:443 cached
-OK 105ms test.red-blaze.test-cdn-kkk.com:443 cached
-OK 191ms hu.chocolatemango.live:443 cached
-OK 80ms square-sea-36d2.sendconfig.workers.dev:443 cached
-OK 137ms test.raw-maple.test-cdn-kkk.com:443 cached
-OK 155ms test.bold-stone.test-cdn-kkk.com:443 cached
-OK 343ms nl.normbot.ru:443 cached
-OK 125ms test.iron-coral.test-cdn-kkk.com:443 cached
-OK 136ms www.visaeurope.ch:2083 cached
-OK 84ms cf.008500.xyz:443 cached
-OK 106ms www.visasoutheasteurope.com:2096 cached
-OK 126ms test.wide-frost.test-cdn-kkk.com:8443 cached
-OK 237ms srv31.towersflowerss.com:443 cached
-OK 158ms 189.74.115.11:443
-OK 174ms 189.74.118.20:443
-OK 135ms 189.74.117.43:443
-OK 172ms 189.74.116.84:443
-OK 181ms nl.fatvenv.space:443 cached
-OK 67ms usa.fatvenv.space:443 cached
-OK 93ms dem.fatvenv.space:443 cached
+OK 186ms 95.163.211.237:8080
+OK 187ms 95.163.211.237:80
+OK 187ms 217.16.29.65:10443
+OK 179ms 176.32.39.29:443
+OK 240ms 45.15.179.54:443
+OK 130ms 45.129.8.204:443
+OK 163ms 89.208.113.16:443
+OK 59ms 45.129.133.8:1270 cached
+OK 257ms saas.sin.fan:443
+OK 215ms bg5.univesalsrv.com:443
+OK 7ms 188.114.98.0:443
+OK 227ms bg2.univesalsrv.com:443
+OK 8ms 104.17.147.22:443
+OK 6ms 172.64.150.43:443
+OK 6ms 162.159.135.234:443
+OK 243ms md3.univesalsrv.com:443
+OK 224ms qq.utiltools.site:443
+OK 155ms 45.12.63.96:443
+OK 59ms www.speedtest.net:443
+OK 155ms 150.40.126.21:443
+OK 13ms 188.114.97.6:443
+OK 165ms rs1.univesalsrv.com:443
+OK 164ms rs4.univesalsrv.com:443
+OK 162ms rs5.univesalsrv.com:443
+OK 9ms 172.64.153.61:443
+OK 188ms 89.35.14.32:443
+OK 167ms rs3.univesalsrv.com:443
+OK 218ms edge.bookmai.com:443
+OK 7ms 162.159.130.234:443
+OK 259ms studio.10media.top:443
+OK 7ms 188.114.99.0:8880
+OK 162ms 150.40.126.22:443
+OK 160ms 150.40.126.24:443
+OK 864ms reaza.localip.ir:443
+OK 544ms 36a466g.fi1.h1clayd.click:443
+OK 219ms bg4.univesalsrv.com:443
+OK 220ms bg3.univesalsrv.com:443
+OK 167ms cl-glb6e059ee.gcdn.co:443
+OK 454ms samgeez.online:8443
+OK 164ms rs2.univesalsrv.com:443
+OK 7ms 151.101.173.81:443
+OK 7ms 188.114.98.0:2053
+OK 188ms nl2.balancer.vbuste-bot.com:443
+OK 35ms www.epicgames.com:2095
+OK 86ms us2-2.998998.best:443
+OK 175ms 193.233.82.201:443
+OK 268ms 95.174.68.188:14430
+OK 214ms de2.balancer.vbuste-bot.com:443
+OK 402ms cmfree-hkt.leyali.kdns.fr:443
+OK 146ms 185.125.50.181:443
+OK 182ms 89.35.14.34:443
+OK 175ms 72.56.241.230:443
+OK 236ms fl1.balancer.vbuste-bot.com:443
+OK 8ms 172.64.229.129:2052
+OK 220ms de1.balancer.vbuste-bot.com:443
+OK 183ms 89.35.14.31:443
+OK 225ms md2.univesalsrv.com:443
+OK 163ms 64.188.70.56:443
+OK 189ms 158.160.231.108:8443
+OK 7ms 104.26.12.31:80
+OK 190ms srv80.towersflowerss.com:443
+OK 7ms 104.18.3.108:8443
+OK 7ms 104.31.16.158:443
+OK 7ms 172.67.204.84:443
+OK 7ms 188.114.96.3:443
+OK 7ms 104.21.61.58:443
+OK 7ms 185.148.107.253:8880
+OK 240ms test.firm-tower.test-cdn-kkk.com:443
+OK 7ms 45.130.125.253:8880
+OK 191ms 84.201.131.34:443
+OK 203ms 103.213.249.46:443
+OK 168ms test.vast-mesa.test-cdn-kkk.com:443
+OK 7ms 104.18.2.108:8443
+OK 156ms 193.24.235.214:443
+OK 6ms 104.18.2.26:2083
+OK 7ms 104.21.25.157:443
+OK 7ms 198.177.56.253:8880
+OK 7ms 141.101.123.253:8880
+OK 7ms 92.53.191.253:8880
+OK 7ms 104.18.3.150:443
+OK 228ms 185.177.219.186:443
+OK 7ms 104.18.3.26:2083
+OK 185ms nlp.musicperec.ru:443
+OK 77ms cdn.prostovpn.website:2087
+OK 185ms test.grey-lance.test-cdn-kkk.com:443
+OK 182ms 38.147.187.14:443
+OK 148ms test.red-blaze.test-cdn-kkk.com:443
+OK 370ms hu.chocolatemango.live:443
+OK 49ms square-sea-36d2.sendconfig.workers.dev:443
+OK 198ms test.raw-maple.test-cdn-kkk.com:443
+OK 206ms test.bold-stone.test-cdn-kkk.com:443
+OK 234ms nl.normbot.ru:443
+OK 183ms test.iron-coral.test-cdn-kkk.com:443
+OK 52ms www.visaeurope.ch:2083
+OK 99ms cf.008500.xyz:443
+OK 69ms www.visasoutheasteurope.com:2096
+OK 176ms test.wide-frost.test-cdn-kkk.com:8443
+OK 239ms srv31.towersflowerss.com:443
+OK 189ms 178.20.46.61:2053
+OK 179ms 87.251.84.61:443
+OK 199ms 153.79.180.173:443 cached
+OK 105ms nl.fatvenv.space:443
+OK 85ms usa.fatvenv.space:443
+OK 75ms dem.fatvenv.space:443
