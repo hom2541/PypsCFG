@@ -1,6 +1,6 @@
-BlackList: raw=3822, checked=2557
-WhiteList: raw=1334, checked=228
+BlackList: raw=5883, checked=4781
+WhiteList: raw=1366, checked=229
 FavoriteSubBlack: raw=0, checked=0
-LiteBlackList: raw=2647, checked=1864
-LiteWhiteList: raw=870, checked=45
-merged_all_Checked: 2782
+LiteBlackList: raw=1712, checked=1088
+LiteWhiteList: raw=902, checked=60
+merged_all_Checked: 5007
