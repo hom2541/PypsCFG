@@ -1014,8 +1014,8 @@ DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
 DROP unsupported/blocked :: # profile-title: 🏴 ЧЕРНЫЕ СПИСКИ 🏴 BLACK LISTS | Полная • Full | VLESS
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-27 / 06:51 (Moscow)
-DROP unsupported/blocked :: # Количество: 3316
+DROP unsupported/blocked :: # Date/Time: 2026-12-27 / 19:09 (Moscow)
+DROP unsupported/blocked :: # Количество: 411
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: #profile-title: WL RUS (selected)
 DROP unsupported/blocked :: #profile-update-interval: 24
@@ -1049,19 +1049,14 @@ DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-27 / 06:48 (Moscow)
-DROP unsupported/blocked :: # Количество: 5
+DROP unsupported/blocked :: # Date/Time: 2026-12-27 / 19:58 (Moscow)
+DROP unsupported/blocked :: # Количество: 0
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-27 / 06:48 (Moscow)
-DROP unsupported/blocked :: # Количество: 37
+DROP unsupported/blocked :: # Date/Time: 2026-12-27 / 19:58 (Moscow)
+DROP unsupported/blocked :: # Количество: 30
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-DROP duplicate :: vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@37.139.41.0:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=chrome##🇺🇸
-DROP duplicate :: vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@37.139.41.0:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=firefox##🇺🇸
-DROP duplicate :: vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@37.139.41.0:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=ios##🇺🇸
-DROP duplicate :: vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@37.139.41.0:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=qq##🇺🇸
-DROP duplicate :: vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@37.139.41.0:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=safari##🇺🇸
 DROP unsupported/blocked :: #profile-update-interval: 1
 DROP unsupported/blocked :: #profile-title: 👻GhostVPN
 DROP unsupported/blocked :: #support-url: https://t.me/GhostVpn_Support_Bot
@@ -1069,46 +1064,39 @@ DROP unsupported/blocked :: #profile-web-page-url: https://t.me/GhostVpn_net
 DROP unsupported/blocked :: #announce: base64:8J+RuyBHaG9zdFZQTiAtINCR0YvRgdGC0YDRi9C5INC4INCd0LDQtNGR0LbQvdGL0Lkg0JLQn9CdCuKciO+4jyDQotC10LvQtdCz0YDQsNC8OiBAR2hvc3RWcG5fbmV0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Полная • Full
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-27 / 06:48 (Moscow)
-DROP unsupported/blocked :: # Количество: 37
+DROP unsupported/blocked :: # Date/Time: 2026-12-27 / 19:58 (Moscow)
+DROP unsupported/blocked :: # Количество: 40
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-DROP duplicate :: vless://517f7ccd-1324-4215-b358-4c2a413c6878@170.168.18.112:443?security=reality&sni=player.vimeo.com&pbk=UZKrOusu0M0i3gnqDanh2yXXkTibNEjj41Hsvah2XlI&type=xhttp&path=%2F&mode=auto&fp=android##🇪🇪
-DROP duplicate :: vless://517f7ccd-1324-4215-b358-4c2a413c6878@170.168.18.112:443?security=reality&sni=player.vimeo.com&pbk=UZKrOusu0M0i3gnqDanh2yXXkTibNEjj41Hsvah2XlI&type=xhttp&path=%2F&mode=auto&fp=chrome##🇪🇪
-DROP duplicate :: vless://517f7ccd-1324-4215-b358-4c2a413c6878@170.168.18.112:443?security=reality&sni=player.vimeo.com&pbk=UZKrOusu0M0i3gnqDanh2yXXkTibNEjj41Hsvah2XlI&type=xhttp&path=%2F&mode=auto&fp=edge##🇪🇪
-DROP duplicate :: vless://517f7ccd-1324-4215-b358-4c2a413c6878@170.168.18.112:443?security=reality&sni=player.vimeo.com&pbk=UZKrOusu0M0i3gnqDanh2yXXkTibNEjj41Hsvah2XlI&type=xhttp&path=%2F&mode=auto&fp=firefox##🇪🇪
-DROP duplicate :: vless://517f7ccd-1324-4215-b358-4c2a413c6878@170.168.18.112:443?security=reality&sni=player.vimeo.com&pbk=UZKrOusu0M0i3gnqDanh2yXXkTibNEjj41Hsvah2XlI&type=xhttp&path=%2F&mode=auto&fp=qq##🇪🇪
-DROP duplicate :: vless://b74fc3a6-9e0d-498d-8dec-410f9490af6b@176.108.252.122:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=storage.zhaopn.xyz&pbk=tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI&sid=8a575f3dcc41f518&fp=firefox##🇫🇮
-DROP duplicate :: vless://7eeb17bf-e4fa-4fcc-a40b-3139a6d96103@176.109.111.238:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=storage.zhaopn.xyz&pbk=tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI&sid=8a575f3dcc41f518&fp=edge##🇫🇮
-DROP duplicate :: vless://7eeb17bf-e4fa-4fcc-a40b-3139a6d96103@176.109.111.238:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=storage.zhaopn.xyz&pbk=tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI&sid=8a575f3dcc41f518&fp=firefox##🇫🇮
-DROP duplicate :: vless://7eeb17bf-e4fa-4fcc-a40b-3139a6d96103@176.109.111.238:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=storage.zhaopn.xyz&pbk=tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI&sid=8a575f3dcc41f518&fp=ios##🇫🇮
-DROP duplicate :: vless://7eeb17bf-e4fa-4fcc-a40b-3139a6d96103@176.109.111.238:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=storage.zhaopn.xyz&pbk=tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI&sid=8a575f3dcc41f518&fp=qq##🇫🇮
-DROP duplicate :: vless://7eeb17bf-e4fa-4fcc-a40b-3139a6d96103@176.109.111.238:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=storage.zhaopn.xyz&pbk=tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI&sid=8a575f3dcc41f518&fp=safari##🇫🇮
-DROP duplicate :: vless://b74fc3a6-9e0d-498d-8dec-410f9490af6b@176.108.252.122:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=storage.zhaopn.xyz&pbk=tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI&sid=8a575f3dcc41f518&fp=android##🇫🇮
-DROP duplicate :: vless://b74fc3a6-9e0d-498d-8dec-410f9490af6b@176.108.252.122:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=storage.zhaopn.xyz&pbk=tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI&sid=8a575f3dcc41f518&fp=chrome##🇫🇮
-DROP duplicate :: vless://b74fc3a6-9e0d-498d-8dec-410f9490af6b@176.108.252.122:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=storage.zhaopn.xyz&pbk=tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI&sid=8a575f3dcc41f518&fp=qq##🇫🇮
-DROP duplicate :: vless://b74fc3a6-9e0d-498d-8dec-410f9490af6b@176.108.252.122:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=storage.zhaopn.xyz&pbk=tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI&sid=8a575f3dcc41f518&fp=safari##🇫🇮
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=ios##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel&fp=ios##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel&fp=safari##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=android##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=chrome##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=edge##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=qq##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel&fp=android##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel&fp=edge##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel&fp=firefox##🇳🇴
-DROP duplicate :: vless://f375e707-a63d-4cef-bdae-309d7da749ce@185.50.202.181:7443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=95.174.93.249&pbk=ddf32utIt27qNHN_YrajN6hJdYZqFbGp7jrRWq7u8xw&sid=f1c5633922076571&fp=edge##🇳🇱
-DROP duplicate :: vless://f375e707-a63d-4cef-bdae-309d7da749ce@185.50.202.181:7443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=95.174.93.249&pbk=ddf32utIt27qNHN_YrajN6hJdYZqFbGp7jrRWq7u8xw&sid=f1c5633922076571&fp=android##🇳🇱
-DROP duplicate :: vless://f375e707-a63d-4cef-bdae-309d7da749ce@185.50.202.181:7443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=95.174.93.249&pbk=ddf32utIt27qNHN_YrajN6hJdYZqFbGp7jrRWq7u8xw&sid=f1c5633922076571&fp=chrome##🇳🇱
-DROP duplicate :: vless://f375e707-a63d-4cef-bdae-309d7da749ce@185.50.202.181:7443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=95.174.93.249&pbk=ddf32utIt27qNHN_YrajN6hJdYZqFbGp7jrRWq7u8xw&sid=f1c5633922076571&fp=qq##🇳🇱
-DROP duplicate :: vless://f375e707-a63d-4cef-bdae-309d7da749ce@185.50.202.181:7443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=95.174.93.249&pbk=ddf32utIt27qNHN_YrajN6hJdYZqFbGp7jrRWq7u8xw&sid=f1c5633922076571&fp=safari##🇳🇱
-DROP duplicate :: vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@37.139.41.0:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=chrome##🇺🇸
-DROP duplicate :: vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@37.139.41.0:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=firefox##🇺🇸
-DROP duplicate :: vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@37.139.41.0:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=ios##🇺🇸
-DROP duplicate :: vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@37.139.41.0:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=qq##🇺🇸
-DROP duplicate :: vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@37.139.41.0:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=safari##🇺🇸
-DROP duplicate :: hysteria2://25a90ecb-566c-4a3c-a5e2-c16b992cb374@45.150.38.245:443?sni=45.150.38.245&alpn=h3##🇦🇹
-DROP duplicate :: hysteria2://410cfab3-32a2-4e34-838e-1fef8802d732@45.150.38.245:443?sni=45.150.38.245##🇦🇹
+DROP duplicate :: vless://8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd@5.42.106.78:10443?flow=xtls-rprx-vision&security=tls&sni=mart.de-popular-cars.bar&alpn=h2%2Chttp%2F1.1&fp=firefox##🇪🇸
+DROP duplicate :: vless://8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd@5.42.106.78:10443?flow=xtls-rprx-vision&security=tls&sni=mart.de-popular-cars.bar&alpn=h2%2Chttp%2F1.1&fp=edge##🇪🇸
+DROP duplicate :: vless://8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd@5.42.106.78:10443?flow=xtls-rprx-vision&security=tls&sni=mart.de-popular-cars.bar&alpn=h2%2Chttp%2F1.1&fp=ios##🇪🇸
+DROP duplicate :: vless://8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd@5.42.106.78:10443?flow=xtls-rprx-vision&security=tls&sni=mart.de-popular-cars.bar&alpn=h2%2Chttp%2F1.1&fp=qq##🇪🇸
+DROP duplicate :: vless://8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd@5.42.106.78:10443?flow=xtls-rprx-vision&security=tls&sni=mart.de-popular-cars.bar&alpn=h2%2Chttp%2F1.1&fp=safari##🇪🇸
+DROP duplicate :: vless://2120334c-daf3-4856-be8a-80e45c86cfa5@5.23.53.133:453?security=tls&sni=s13.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=android##🇺🇸
+DROP duplicate :: vless://2120334c-daf3-4856-be8a-80e45c86cfa5@5.23.53.133:453?security=tls&sni=s13.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=chrome##🇺🇸
+DROP duplicate :: vless://2120334c-daf3-4856-be8a-80e45c86cfa5@5.23.53.133:453?security=tls&sni=s13.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=firefox##🇺🇸
+DROP duplicate :: vless://2120334c-daf3-4856-be8a-80e45c86cfa5@5.23.53.133:453?security=tls&sni=s13.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=ios##🇺🇸
+DROP duplicate :: vless://2120334c-daf3-4856-be8a-80e45c86cfa5@5.23.53.133:453?security=tls&sni=s13.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=safari##🇺🇸
+DROP duplicate :: vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=chrome##🇺🇸
+DROP duplicate :: vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=firefox##🇺🇸
+DROP duplicate :: vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=ios##🇺🇸
+DROP duplicate :: vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=qq##🇺🇸
+DROP duplicate :: vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=safari##🇺🇸
+DROP duplicate :: vless://0658574f-ae36-4b4f-8adc-36d673d81bde@185.103.100.210:443?flow=xtls-rprx-vision&security=reality&sni=ru-05.cxdx.ru&pbk=tYaUL70fORUuRuK2sTkvSUT_ax6ZEuSk6G7tGHWuRDs&sid=b4e781ca09585b4d&fp=android##🌐
+DROP duplicate :: vless://0658574f-ae36-4b4f-8adc-36d673d81bde@185.103.100.210:443?flow=xtls-rprx-vision&security=reality&sni=ru-05.cxdx.ru&pbk=tYaUL70fORUuRuK2sTkvSUT_ax6ZEuSk6G7tGHWuRDs&sid=b4e781ca09585b4d&fp=chrome##🌐
+DROP duplicate :: vless://0658574f-ae36-4b4f-8adc-36d673d81bde@185.103.100.210:443?flow=xtls-rprx-vision&security=reality&sni=ru-05.cxdx.ru&pbk=tYaUL70fORUuRuK2sTkvSUT_ax6ZEuSk6G7tGHWuRDs&sid=b4e781ca09585b4d&fp=edge##🌐
+DROP duplicate :: vless://0658574f-ae36-4b4f-8adc-36d673d81bde@185.103.100.210:443?flow=xtls-rprx-vision&security=reality&sni=ru-05.cxdx.ru&pbk=tYaUL70fORUuRuK2sTkvSUT_ax6ZEuSk6G7tGHWuRDs&sid=b4e781ca09585b4d&fp=qq##🌐
+DROP duplicate :: vless://0658574f-ae36-4b4f-8adc-36d673d81bde@185.103.100.210:443?flow=xtls-rprx-vision&security=reality&sni=ru-05.cxdx.ru&pbk=tYaUL70fORUuRuK2sTkvSUT_ax6ZEuSk6G7tGHWuRDs&sid=b4e781ca09585b4d&fp=safari##🌐
+DROP duplicate :: vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=chrome##🌐
+DROP duplicate :: vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=edge##🌐
+DROP duplicate :: vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=firefox##🌐
+DROP duplicate :: vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=qq##🌐
+DROP duplicate :: vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=safari##🌐
+DROP duplicate :: trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=chrome##🇫🇮
+DROP duplicate :: trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=firefox##🇫🇮
+DROP duplicate :: trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=android##🇫🇮
+DROP duplicate :: trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=edge##🇫🇮
+DROP duplicate :: trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=safari##🇫🇮
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: #profile-title:🍏 CID VPN 🍏
@@ -2120,8 +2108,8 @@ DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o
 DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#498.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-27 / 06:48 (Moscow)
-DROP unsupported/blocked :: # Количество: 37
+DROP unsupported/blocked :: # Date/Time: 2026-12-27 / 19:58 (Moscow)
+DROP unsupported/blocked :: # Количество: 30
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP dead endpoint :: 184.170.131.163:443
 DROP dead endpoint :: 85.239.49.68:4443
@@ -2889,8 +2877,8 @@ DROP dead endpoint :: lol-rou-0001.api.neuralrelay.stream:443
 DROP dead endpoint :: 167.253.153.147:443
 DROP dead endpoint :: 72.56.34.155:9443
 DROP dead endpoint :: 218.152.227.25:12000
-DROP dead endpoint :: proxyip.jp.cmliussss.net:443
-DROP dead endpoint :: 140.245.65.122:443
+DROP dead endpoint :: 302fe5g.lv2.velvetoak.icu:443
+DROP dead endpoint :: ad1094t.nl20.corvelin.icu:443
 DROP dead endpoint :: 84.252.149.198:4436
 DROP dead endpoint :: 176.114.122.24:4436
 DROP dead endpoint :: 217.16.21.98:27472
@@ -3158,6 +3146,7 @@ DROP dead endpoint :: 51.250.105.64:443
 DROP dead endpoint :: 51.250.27.60:443
 DROP dead endpoint :: 84.201.162.47:4249
 DROP dead endpoint :: 185.241.193.137:51191
+DROP dead endpoint :: 84.201.145.188:443
 DROP dead endpoint :: 109.120.188.18:1488
 DROP dead endpoint :: 158.160.201.80:51102
 DROP dead endpoint :: 51.250.44.57:8443
@@ -3261,7 +3250,6 @@ DROP dead endpoint :: 51.250.79.203:7443
 DROP dead endpoint :: 91.219.226.127:443
 DROP dead endpoint :: 51.250.33.87:443
 DROP dead endpoint :: 109.120.181.136:1488
-DROP dead endpoint :: 51.250.38.225:443
 DROP dead endpoint :: 51.250.105.64:4443
 DROP dead endpoint :: 158.160.202.13:443
 DROP dead endpoint :: 130.193.59.3:443
@@ -4012,18 +4000,6 @@ DROP dead endpoint :: srv168.towersflowerss.com:443
 DROP dead endpoint :: kz.appav.online:2083
 DROP dead endpoint :: usp.musicperec.ru:443
 DROP dead endpoint :: hk.chinablog.xyz:8080
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 45.150.38.245:443
-DROP dead endpoint :: 45.150.38.245:443
 DROP dead endpoint :: 85.136.80.77:443
 DROP dead endpoint :: ru.fatvenv.space:8443
 DROP dead endpoint :: 85.136.81.101:8443
@@ -4593,6 +4569,7 @@ DROP dead endpoint :: 51.250.105.64:443
 DROP dead endpoint :: 51.250.27.60:443
 DROP dead endpoint :: 84.201.162.47:4249
 DROP dead endpoint :: 185.241.193.137:51191
+DROP dead endpoint :: 84.201.145.188:443
 DROP dead endpoint :: 109.120.188.18:1488
 DROP dead endpoint :: 158.160.201.80:51102
 DROP dead endpoint :: 51.250.44.57:8443
@@ -4696,7 +4673,6 @@ DROP dead endpoint :: 51.250.79.203:7443
 DROP dead endpoint :: 91.219.226.127:443
 DROP dead endpoint :: 51.250.33.87:443
 DROP dead endpoint :: 109.120.181.136:1488
-DROP dead endpoint :: 51.250.38.225:443
 DROP dead endpoint :: 51.250.105.64:4443
 DROP dead endpoint :: 158.160.202.13:443
 DROP dead endpoint :: 130.193.59.3:443
@@ -5156,15 +5132,3 @@ DROP dead endpoint :: 91.219.227.200:7443
 DROP dead endpoint :: 79.174.95.135:5447
 DROP dead endpoint :: 79.174.95.135:5443
 DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 45.150.38.245:443
-DROP dead endpoint :: 45.150.38.245:443
