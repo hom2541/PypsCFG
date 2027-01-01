@@ -128,9 +128,9 @@ OK 630ms da1c91t.es2.hopnode.icu:443 cached
 OK 146ms 13.141.36.10:443 cached
 OK 165ms 132.243.65.36:8443 cached
 OK 146ms 87.58.201.152:8443 cached
-OK 138ms 132.243.65.76:8443
+OK 138ms 132.243.65.76:8443 cached
 OK 2ms 104.21.63.142:2052 cached
-OK 151ms 103.27.157.217:8443
+OK 151ms 103.27.157.217:8443 cached
 OK 167ms 82.41.162.192:443 cached
 OK 159ms 31.77.248.223:8443 cached
 OK 151ms 5da348t.fi21.h1clayd.shop:443 cached
@@ -183,7 +183,7 @@ OK 377ms b99f90x.es2.hopnode.icu:443 cached
 OK 154ms 194.238.79.86:443 cached
 OK 84ms 100.62.176.71:443 cached
 OK 202ms usir.vgs.net.tr:443 cached
-OK 6ms 172.67.155.224:443
+OK 6ms 172.67.155.224:443 cached
 OK 144ms 195.206.235.240:443 cached
 OK 175ms 45.67.202.173:443 cached
 OK 147ms 195.206.235.222:443 cached
@@ -219,7 +219,7 @@ OK 146ms 84.75.64.190:443 cached
 OK 159ms 208.69.78.158:443 cached
 OK 55ms 170.101.101.211:443 cached
 OK 20ms 54.148.89.32:443 cached
-OK 6ms 104.21.34.106:443
+OK 6ms 104.21.34.106:443 cached
 OK 2ms 172.67.146.22:443 cached
 OK 111ms 140.83.50.165:443 cached
 OK 74ms 64.50.179.7:52014 cached
